@@ -39,41 +39,41 @@ A rejected hypothesis is a valid result. Report it as clearly as a supported one
 ## 4. Work plan
 
 ### Week 1: Foundation and k-means (Parts A, B)
-- [ ] Set up the repository, environment and seeds; record the data source and file checksum
-- [ ] Check ranges, duplicates and skew; check spelling of variety names by script
-- [ ] Save the split
-- [ ] Study feature correlation; choose the scaling and feature set
-- [ ] Write k-means in NumPy; match scikit-learn's best inertia to within 1%
-- [ ] Compare k = 2 to 15; commit to one k
-- [ ] Show two limits of k-means; unlock labels and score
+- [x] Set up the repository, environment and seeds; record the data source and file checksum
+- [x] Check ranges, duplicates and skew; check spelling of variety names by script
+- [x] Save the split
+- [x] Study feature correlation; choose the scaling and feature set
+- [x] Write k-means in NumPy; match scikit-learn's best inertia to within 1%
+- [x] Compare k = 2 to 15; commit to one k
+- [x] Show two limits of k-means; unlock labels and score
 
 **Done when:** the NumPy version passes the 1% check and the chosen k was committed before scoring.
 
 ### Week 2: Segmentation and density (Parts C, D)
-- [ ] Segment the sample image by colour, then by colour and position
-- [ ] Draw the k-distance plot; map clusters and noise over `eps` and `min_samples`
-- [ ] Commit to a DBSCAN setting, or document why none works
-- [ ] Add the k-nearest neighbours step for new points
-- [ ] Run one further algorithm; score both
+- [x] Segment the sample image by colour, then by colour and position
+- [x] Draw the k-distance plot; map clusters and noise over `eps` and `min_samples`
+- [x] Commit to a DBSCAN setting, or document why none works
+- [x] Add the k-nearest neighbours step for new points
+- [x] Run one further algorithm; score both
 
 **Done when:** a parameter map supports the DBSCAN conclusion, positive or negative.
 
 ### Week 3: Mixtures and novelty (Parts E, F)
-- [ ] Fit 1 to 15 components with four covariance types; compare BIC and AIC
-- [ ] Derive the parameter count for the full-covariance model
-- [ ] Fit Bayesian mixtures under three concentration priors
-- [ ] Commit to a model; score it; complete the RQ1 comparison table
-- [ ] Run the anomaly and novelty experiments with three or more detectors and the Area baseline
-- [ ] Repeat novelty detection with each variety held out in turn (the handout asks for one extra; the product needs all seven)
+- [x] Fit 1 to 15 components with four covariance types; compare BIC and AIC
+- [x] Derive the parameter count for the full-covariance model
+- [x] Fit Bayesian mixtures under three concentration priors
+- [x] Commit to a model; score it; complete the RQ1 comparison table
+- [x] Run the anomaly and novelty experiments with three or more detectors and the Area baseline
+- [x] Repeat novelty detection with each variety held out in turn (the handout asks for one extra; the product needs all seven)
 
 **Done when:** the RQ1 and RQ3 tables are complete.
 
 ### Week 4: Fifty labels, writing, handoff (Parts G, H)
-- [ ] Compare the five labelling strategies over 10+ seeds
-- [ ] Optional bonus: autoencoder against PCA
-- [ ] Write the report (at most 10 pages) and the page for the cooperative
+- [x] Compare the five labelling strategies over 10+ seeds
+- [ ] Optional bonus: autoencoder against PCA (skipped by choice)
+- [x] Write the report (at most 10 pages) and the page for the cooperative
 - [ ] Run everything from a clean environment
-- [ ] Complete the handoff in Section 7
+- [x] Complete the handoff in Section 7
 
 **Done when:** a clean run reproduces every number in the report.
 
@@ -100,11 +100,11 @@ A rejected hypothesis is a valid result. Report it as clearly as a supported one
 
 **For the data product:**
 
-- [ ] Saved split (row IDs)
-- [ ] Preprocessing choice, with its reason
-- [ ] Recommended variety model, both with 50 labels and with all labels
-- [ ] Confusion matrix on development data, from cross-validation
-- [ ] Recommended novelty detector, with results for each held-out variety
-- [ ] List of variety pairs that the models confuse
+- [x] Saved split (row IDs)
+- [x] Preprocessing choice, with its reason
+- [x] Recommended variety model, both with 50 labels and with all labels
+- [x] Confusion matrix on development data, from cross-validation
+- [x] Recommended novelty detector, with results for each held-out variety
+- [x] List of variety pairs that the models confuse
 
 **Decision at handoff:** proceed if the evidence supports at least one of the product's outputs (variety mix, or unfamiliar-bean alerts). Otherwise narrow the product to the part that works.

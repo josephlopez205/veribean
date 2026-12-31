@@ -1,10 +1,9 @@
-"""Fill the report, decision log and handoff from results/, then print the report to PDF."""
+"""Fill the paper, cooperative page, decision log and handoff from results/, then compile the PDFs."""
 import math
 import os
 import shutil
 import subprocess
 import sys
-import tempfile
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
@@ -47,18 +46,27 @@ def first_commit(path):
 
 ctx["commits"] = {p: first_commit(f"decisions/part_{p}.json") for p in "abdef"}
 ctx["score_commit"], ctx["f_commit"] = first_commit("results/part_bde_scores.json"), first_commit("results/part_f.json")
-for src, dst in (("report/template.html", "report/report.html"), ("docs/decision_log.template.md", "docs/decision_log.md"), ("handoff/handoff.template.md", "handoff/README.md")):
+for src, dst in (("docs/decision_log.template.md", "docs/decision_log.md"), ("handoff/handoff.template.md", "handoff/README.md")):
     (ROOT / dst).write_text(env.from_string((ROOT / src).read_text(encoding="utf-8")).render(ctx), encoding="utf-8", newline="\n")
 
-names = ["msedge", "chrome", "google-chrome", "chromium", "chromium-browser"]
-paths = [shutil.which(n) for n in names] + [os.path.join(os.environ.get(v, ""), p) for v in ("ProgramFiles", "ProgramFiles(x86)")
-         for p in (r"Google\Chrome\Application\chrome.exe", r"Microsoft\Edge\Application\msedge.exe")]
-browser = next((p for p in paths if p and Path(p).is_file()), None)
-if browser is None:
-    print("No Chrome or Edge found: open report/report.html and print it to PDF by hand.")
-else:
-    pdf = ROOT / "report" / "report.pdf"
-    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
-        subprocess.run([browser, "--headless", "--disable-gpu", f"--user-data-dir={tmp}", "--no-pdf-header-footer",
-                        f"--print-to-pdf={pdf}", (ROOT / "report" / "report.html").as_uri()], check=True, capture_output=True, timeout=120)
-    print("wrote", pdf.relative_to(ROOT))
+# LaTeX documents use \VAR{...} and \BLOCK{...}, and percentages must be escaped.
+tex = env.overlay(variable_start_string=r"\VAR{", variable_end_string="}", block_start_string=r"\BLOCK{", block_end_string="}",
+                  comment_start_string="<#", comment_end_string="#>")
+tex.filters = {**env.filters, "zip": zip, **{f"p{n}": (lambda x, n=n: f"{100 * x:.{n}f}\\%") for n in range(4)}}
+kept_counts = kept[0]
+lof = F["novelty_mean"]["BARBUNYA"]["Local outlier factor"]
+ctx.update(counts={v: sum(r[v] for r in S["tables"]["kmeans"].values()) for v in S["variety_means"]}, bgmin=min(kept_counts), bgmax=max(kept_counts),
+           derm=sorted((r["DERMASON"] for r in S["tables"]["gmm"].values()), reverse=True),
+           alert=.01 * lof["recall"] / (.01 * lof["recall"] + .99 * lof["false_alarm"]))
+engine = os.environ.get("TECTONIC") or shutil.which("tectonic")
+for name in ("paper", "cooperative"):
+    src = ROOT / "paper" / f"{name}.template.tex"
+    out = ROOT / "paper" / f"{name}.tex"
+    out.write_text(tex.from_string(src.read_text(encoding="utf-8")).render(ctx), encoding="utf-8", newline="\n")
+    if engine:
+        r = subprocess.run([engine, "--keep-logs", out.name], cwd=out.parent, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        print("\n".join(l for l in r.stderr.splitlines() if "error" in l or "warning" in l))
+        r.check_returncode()
+        print(f"wrote paper/{name}.pdf")
+if not engine:
+    print("Tectonic not found: the .tex files are written; compile them with Tectonic, pdfLaTeX or Overleaf.")
