@@ -1,0 +1,15 @@
+{
+  "part": "F",
+  "choice": "Five detectors with fixed, untuned settings plus an Area-only baseline, on the Part A representation refitted on each training set.",
+  "gmm": {"n_components": 15, "covariance_type": "full"},
+  "isolation_forest": {"n_estimators": 300},
+  "lof": {"n_neighbors": 20},
+  "ocsvm": {"nu": 0.02, "gamma": "scale"},
+  "pca_error": "Squared reconstruction error of the 16 standardised features from 7 components",
+  "area_baseline": "Kernel density of standardised Area alone, Scott bandwidth",
+  "flag_rate": 0.02,
+  "harder_variety_prediction": "SIRA",
+  "evidence": "Mixture settings are carried over from Part E, the others are library defaults or follow the 2% flag rate. Sira is predicted to be harder than Bombay because its mean size and shape lie between those of the other varieties and k-means spreads it over two clusters (Part B table).",
+  "recommendation_rule": "Highest mean average precision over the seven held-out varieties.",
+  "labels_seen": "Part B, D, E and G scores had been seen. No Part F result had been seen."
+}

@@ -1,0 +1,719 @@
+{
+  "scores": [
+    {
+      "model": "k-means, k = 3",
+      "clusters": 3,
+      "noise_pct_dev": 0.0,
+      "noise_pct_test": 0.0,
+      "ari_dev": 0.29754942722715116,
+      "nmi_dev": 0.4858590998616271,
+      "ari_test": 0.29556815005937787,
+      "nmi_test": 0.4818361259741296,
+      "ari_dev_clustered_only": 0.29754942722715116,
+      "nmi_dev_clustered_only": 0.4858590998616271
+    },
+    {
+      "model": "DBSCAN",
+      "clusters": 2,
+      "noise_pct_dev": 2.2798597009414805,
+      "noise_pct_test": 2.5839793281653747,
+      "ari_dev": 0.03441647587029388,
+      "nmi_dev": 0.15203793503767235,
+      "ari_test": 0.035026247210780466,
+      "nmi_test": 0.1528605355175423,
+      "ari_dev_clustered_only": 0.03038984824068142,
+      "nmi_dev_clustered_only": 0.1538569455918563
+    },
+    {
+      "model": "HDBSCAN",
+      "clusters": 2,
+      "noise_pct_dev": 2.2521690972863206,
+      "noise_pct_test": 3.0638612033960873,
+      "ari_dev": 0.034410972368918526,
+      "nmi_dev": 0.15161561618887082,
+      "ari_test": 0.03550905773016827,
+      "nmi_test": 0.1488253252580666,
+      "ari_dev_clustered_only": 0.030228761686894416,
+      "nmi_dev_clustered_only": 0.15326957729481885
+    },
+    {
+      "model": "Gaussian mixture, 15 full",
+      "clusters": 15,
+      "noise_pct_dev": 0.0,
+      "noise_pct_test": 0.0,
+      "ari_dev": 0.49242331983362425,
+      "nmi_dev": 0.6555341515592417,
+      "ari_test": 0.4824594519155379,
+      "nmi_test": 0.6548113394028471,
+      "ari_dev_clustered_only": 0.49242331983362425,
+      "nmi_dev_clustered_only": 0.6555341515592417
+    }
+  ],
+  "tables": {
+    "kmeans": {
+      "0": {
+        "BARBUNYA": 83,
+        "BOMBAY": 0,
+        "CALI": 4,
+        "DERMASON": 2802,
+        "HOROZ": 13,
+        "SEKER": 1615,
+        "SIRA": 1524
+      },
+      "1": {
+        "BARBUNYA": 1,
+        "BOMBAY": 418,
+        "CALI": 1,
+        "DERMASON": 0,
+        "HOROZ": 0,
+        "SEKER": 0,
+        "SIRA": 0
+      },
+      "2": {
+        "BARBUNYA": 973,
+        "BOMBAY": 0,
+        "CALI": 1299,
+        "DERMASON": 35,
+        "HOROZ": 1475,
+        "SEKER": 6,
+        "SIRA": 585
+      }
+    },
+    "dbscan": {
+      "-1": {
+        "BARBUNYA": 36,
+        "BOMBAY": 46,
+        "CALI": 17,
+        "DERMASON": 39,
+        "HOROZ": 86,
+        "SEKER": 12,
+        "SIRA": 11
+      },
+      "0": {
+        "BARBUNYA": 1021,
+        "BOMBAY": 0,
+        "CALI": 1287,
+        "DERMASON": 2798,
+        "HOROZ": 1402,
+        "SEKER": 1609,
+        "SIRA": 2098
+      },
+      "1": {
+        "BARBUNYA": 0,
+        "BOMBAY": 372,
+        "CALI": 0,
+        "DERMASON": 0,
+        "HOROZ": 0,
+        "SEKER": 0,
+        "SIRA": 0
+      }
+    },
+    "hdbscan": {
+      "-1": {
+        "BARBUNYA": 38,
+        "BOMBAY": 48,
+        "CALI": 17,
+        "DERMASON": 37,
+        "HOROZ": 81,
+        "SEKER": 11,
+        "SIRA": 12
+      },
+      "0": {
+        "BARBUNYA": 1019,
+        "BOMBAY": 0,
+        "CALI": 1287,
+        "DERMASON": 2800,
+        "HOROZ": 1407,
+        "SEKER": 1610,
+        "SIRA": 2097
+      },
+      "1": {
+        "BARBUNYA": 0,
+        "BOMBAY": 370,
+        "CALI": 0,
+        "DERMASON": 0,
+        "HOROZ": 0,
+        "SEKER": 0,
+        "SIRA": 0
+      }
+    },
+    "gmm": {
+      "0": {
+        "BARBUNYA": 135,
+        "BOMBAY": 0,
+        "CALI": 2,
+        "DERMASON": 1,
+        "HOROZ": 0,
+        "SEKER": 208,
+        "SIRA": 46
+      },
+      "1": {
+        "BARBUNYA": 0,
+        "BOMBAY": 0,
+        "CALI": 0,
+        "DERMASON": 557,
+        "HOROZ": 1,
+        "SEKER": 127,
+        "SIRA": 185
+      },
+      "2": {
+        "BARBUNYA": 2,
+        "BOMBAY": 0,
+        "CALI": 4,
+        "DERMASON": 0,
+        "HOROZ": 863,
+        "SEKER": 0,
+        "SIRA": 5
+      },
+      "3": {
+        "BARBUNYA": 0,
+        "BOMBAY": 0,
+        "CALI": 0,
+        "DERMASON": 473,
+        "HOROZ": 9,
+        "SEKER": 2,
+        "SIRA": 399
+      },
+      "4": {
+        "BARBUNYA": 714,
+        "BOMBAY": 0,
+        "CALI": 34,
+        "DERMASON": 0,
+        "HOROZ": 0,
+        "SEKER": 0,
+        "SIRA": 0
+      },
+      "5": {
+        "BARBUNYA": 0,
+        "BOMBAY": 0,
+        "CALI": 0,
+        "DERMASON": 9,
+        "HOROZ": 0,
+        "SEKER": 1170,
+        "SIRA": 1
+      },
+      "6": {
+        "BARBUNYA": 0,
+        "BOMBAY": 227,
+        "CALI": 0,
+        "DERMASON": 0,
+        "HOROZ": 0,
+        "SEKER": 0,
+        "SIRA": 0
+      },
+      "7": {
+        "BARBUNYA": 82,
+        "BOMBAY": 0,
+        "CALI": 83,
+        "DERMASON": 0,
+        "HOROZ": 173,
+        "SEKER": 1,
+        "SIRA": 17
+      },
+      "8": {
+        "BARBUNYA": 2,
+        "BOMBAY": 0,
+        "CALI": 6,
+        "DERMASON": 12,
+        "HOROZ": 401,
+        "SEKER": 0,
+        "SIRA": 166
+      },
+      "9": {
+        "BARBUNYA": 7,
+        "BOMBAY": 0,
+        "CALI": 4,
+        "DERMASON": 0,
+        "HOROZ": 6,
+        "SEKER": 24,
+        "SIRA": 1217
+      },
+      "10": {
+        "BARBUNYA": 16,
+        "BOMBAY": 0,
+        "CALI": 708,
+        "DERMASON": 0,
+        "HOROZ": 0,
+        "SEKER": 0,
+        "SIRA": 0
+      },
+      "11": {
+        "BARBUNYA": 3,
+        "BOMBAY": 0,
+        "CALI": 0,
+        "DERMASON": 274,
+        "HOROZ": 9,
+        "SEKER": 85,
+        "SIRA": 41
+      },
+      "12": {
+        "BARBUNYA": 0,
+        "BOMBAY": 0,
+        "CALI": 0,
+        "DERMASON": 1511,
+        "HOROZ": 0,
+        "SEKER": 3,
+        "SIRA": 8
+      },
+      "13": {
+        "BARBUNYA": 1,
+        "BOMBAY": 191,
+        "CALI": 0,
+        "DERMASON": 0,
+        "HOROZ": 0,
+        "SEKER": 0,
+        "SIRA": 0
+      },
+      "14": {
+        "BARBUNYA": 95,
+        "BOMBAY": 0,
+        "CALI": 463,
+        "DERMASON": 0,
+        "HOROZ": 26,
+        "SEKER": 1,
+        "SIRA": 24
+      }
+    }
+  },
+  "matched_best": {
+    "gmm": {
+      "2": {
+        "ari": 0.2821531905740778,
+        "nmi": 0.4335610520029609
+      },
+      "3": {
+        "ari": 0.3035930269395195,
+        "nmi": 0.4947729075516874
+      },
+      "4": {
+        "ari": 0.493616597103462,
+        "nmi": 0.6090868066024184
+      },
+      "5": {
+        "ari": 0.42086780897494264,
+        "nmi": 0.5566667539856969
+      },
+      "6": {
+        "ari": 0.6866342560051762,
+        "nmi": 0.7497109876066496
+      },
+      "7": {
+        "ari": 0.6452890404086944,
+        "nmi": 0.7049423181766326
+      },
+      "8": {
+        "ari": 0.6851402269079243,
+        "nmi": 0.7270182028108968
+      },
+      "9": {
+        "ari": 0.6242870137397195,
+        "nmi": 0.7159942737883777
+      },
+      "10": {
+        "ari": 0.5993565476818303,
+        "nmi": 0.7052553890569423
+      },
+      "11": {
+        "ari": 0.5571959642655534,
+        "nmi": 0.6837615839669448
+      },
+      "12": {
+        "ari": 0.5316233389795699,
+        "nmi": 0.6743700527547465
+      },
+      "13": {
+        "ari": 0.5133967549776212,
+        "nmi": 0.6719026571025603
+      },
+      "14": {
+        "ari": 0.4982573730492096,
+        "nmi": 0.6685164158656952
+      },
+      "15": {
+        "ari": 0.46289447377138726,
+        "nmi": 0.6541776393378959
+      }
+    },
+    "kmeans": {
+      "2": {
+        "ari": 0.28053756577336564,
+        "nmi": 0.43331762933599277
+      },
+      "3": {
+        "ari": 0.2976183740847859,
+        "nmi": 0.48595864407444317
+      },
+      "4": {
+        "ari": 0.4410428547228036,
+        "nmi": 0.6011837613285881
+      },
+      "5": {
+        "ari": 0.554934926879198,
+        "nmi": 0.6922606151591478
+      },
+      "6": {
+        "ari": 0.539374137016774,
+        "nmi": 0.6636059566039647
+      },
+      "7": {
+        "ari": 0.6684036924136675,
+        "nmi": 0.7121043730793639
+      },
+      "8": {
+        "ari": 0.6990700204492175,
+        "nmi": 0.7319403586415412
+      },
+      "9": {
+        "ari": 0.6250294552321252,
+        "nmi": 0.6983278600108871
+      },
+      "10": {
+        "ari": 0.593828856182948,
+        "nmi": 0.6848955043155667
+      },
+      "11": {
+        "ari": 0.5169409151847572,
+        "nmi": 0.6603141062486388
+      },
+      "12": {
+        "ari": 0.5008450112745639,
+        "nmi": 0.6541500681935827
+      },
+      "13": {
+        "ari": 0.4887042294010808,
+        "nmi": 0.6497761928523702
+      },
+      "14": {
+        "ari": 0.45106200469951196,
+        "nmi": 0.6458155424342142
+      },
+      "15": {
+        "ari": 0.42162269968671023,
+        "nmi": 0.6417950144415824
+      }
+    }
+  },
+  "matched_seed_sd": {
+    "gmm": {
+      "2": 3.645276827489559e-05,
+      "3": 0.04829109985706086,
+      "4": 0.024122463244014028,
+      "5": 0.04703346680054914,
+      "6": 0.07931779655442969,
+      "7": 0.03834276980391627,
+      "8": 0.03608656520812839,
+      "9": 0.03925916172790583,
+      "10": 0.046062792771858485,
+      "11": 0.020072182314474128,
+      "12": 0.02893611484211154,
+      "13": 0.019142680601535886,
+      "14": 0.021120064480152027,
+      "15": 0.02307095311956533
+    },
+    "kmeans": {
+      "2": 0.00027867030814412877,
+      "3": 0.04324624014875314,
+      "4": 0.03472651863550071,
+      "5": 0.05784334036594201,
+      "6": 0.0709961226695506,
+      "7": 0.04806692940239773,
+      "8": 0.051330851052208706,
+      "9": 0.04371625735169155,
+      "10": 0.05691177967980417,
+      "11": 0.029413893411031653,
+      "12": 0.03279951234181901,
+      "13": 0.01305312599451169,
+      "14": 0.017626616288740724,
+      "15": 0.019396030458239004
+    }
+  },
+  "uncertain": [
+    {
+      "row_id": 12564,
+      "variety": "DERMASON",
+      "entropy": 1.2218748256557803,
+      "p1": 0.3841118273653424,
+      "p2": 0.3407469412115464,
+      "component_varieties": [
+        "DERMASON",
+        "DERMASON"
+      ],
+      "log_density_percentile": 16.42975816872808
+    },
+    {
+      "row_id": 2162,
+      "variety": "BARBUNYA",
+      "entropy": 1.2198260244306118,
+      "p1": 0.5095997732807837,
+      "p2": 0.2128146043844753,
+      "component_varieties": [
+        "CALI",
+        "SEKER"
+      ],
+      "log_density_percentile": 4.892006645744877
+    },
+    {
+      "row_id": 2076,
+      "variety": "BARBUNYA",
+      "entropy": 1.1717262537519817,
+      "p1": 0.41231217853193847,
+      "p2": 0.3471678474870335,
+      "component_varieties": [
+        "HOROZ",
+        "SEKER"
+      ],
+      "log_density_percentile": 3.442865054458187
+    },
+    {
+      "row_id": 8235,
+      "variety": "SIRA",
+      "entropy": 1.166574695546317,
+      "p1": 0.4407765272842385,
+      "p2": 0.32853900979541767,
+      "component_varieties": [
+        "SIRA",
+        "DERMASON"
+      ],
+      "log_density_percentile": 45.23721617131253
+    },
+    {
+      "row_id": 8099,
+      "variety": "SIRA",
+      "entropy": 1.1560496892968233,
+      "p1": 0.46123027002479444,
+      "p2": 0.35974608095668487,
+      "component_varieties": [
+        "HOROZ",
+        "SIRA"
+      ],
+      "log_density_percentile": 10.642422004799705
+    },
+    {
+      "row_id": 8180,
+      "variety": "SIRA",
+      "entropy": 1.140854820803919,
+      "p1": 0.4928600559577908,
+      "p2": 0.2780688431828445,
+      "component_varieties": [
+        "DERMASON",
+        "DERMASON"
+      ],
+      "log_density_percentile": 48.10780875023076
+    },
+    {
+      "row_id": 6921,
+      "variety": "HOROZ",
+      "entropy": 1.1398693034829877,
+      "p1": 0.42527752217160353,
+      "p2": 0.39182153343820825,
+      "component_varieties": [
+        "HOROZ",
+        "HOROZ"
+      ],
+      "log_density_percentile": 6.5072918589625255
+    },
+    {
+      "row_id": 8227,
+      "variety": "SIRA",
+      "entropy": 1.1373043834912187,
+      "p1": 0.5505037489138023,
+      "p2": 0.22836341837600072,
+      "component_varieties": [
+        "HOROZ",
+        "DERMASON"
+      ],
+      "log_density_percentile": 11.353147498615469
+    },
+    {
+      "row_id": 1279,
+      "variety": "SEKER",
+      "entropy": 1.1252842250971888,
+      "p1": 0.4332921523511178,
+      "p2": 0.39157441159268147,
+      "component_varieties": [
+        "SEKER",
+        "SEKER"
+      ],
+      "log_density_percentile": 12.248477016798965
+    },
+    {
+      "row_id": 8262,
+      "variety": "SIRA",
+      "entropy": 1.1103880056365676,
+      "p1": 0.4083676398999643,
+      "p2": 0.3491557849972008,
+      "component_varieties": [
+        "SIRA",
+        "DERMASON"
+      ],
+      "log_density_percentile": 63.94683404098209
+    },
+    {
+      "row_id": 2087,
+      "variety": "BARBUNYA",
+      "entropy": 1.108143153148135,
+      "p1": 0.5178093864670229,
+      "p2": 0.3108825287482115,
+      "component_varieties": [
+        "HOROZ",
+        "SIRA"
+      ],
+      "log_density_percentile": 3.6643898836994646
+    },
+    {
+      "row_id": 1359,
+      "variety": "SEKER",
+      "entropy": 1.0854478179248281,
+      "p1": 0.4084374763670395,
+      "p2": 0.3824519707972974,
+      "component_varieties": [
+        "SEKER",
+        "SEKER"
+      ],
+      "log_density_percentile": 25.28152113716079
+    },
+    {
+      "row_id": 4603,
+      "variety": "CALI",
+      "entropy": 1.0817071872566588,
+      "p1": 0.42515391747186865,
+      "p2": 0.3264150802013042,
+      "component_varieties": [
+        "CALI",
+        "BARBUNYA"
+      ],
+      "log_density_percentile": 34.76093778844378
+    },
+    {
+      "row_id": 12461,
+      "variety": "DERMASON",
+      "entropy": 1.0811239045604464,
+      "p1": 0.41056227315918625,
+      "p2": 0.33808067233113204,
+      "component_varieties": [
+        "DERMASON",
+        "DERMASON"
+      ],
+      "log_density_percentile": 70.69411113162268
+    },
+    {
+      "row_id": 2180,
+      "variety": "BARBUNYA",
+      "entropy": 1.0782515431374269,
+      "p1": 0.5584452557693527,
+      "p2": 0.20908545326788733,
+      "component_varieties": [
+        "CALI",
+        "BARBUNYA"
+      ],
+      "log_density_percentile": 8.851762968432713
+    },
+    {
+      "row_id": 12393,
+      "variety": "DERMASON",
+      "entropy": 1.0780003505507103,
+      "p1": 0.4207662560731081,
+      "p2": 0.33561479708914044,
+      "component_varieties": [
+        "DERMASON",
+        "DERMASON"
+      ],
+      "log_density_percentile": 65.65442126638361
+    },
+    {
+      "row_id": 6760,
+      "variety": "HOROZ",
+      "entropy": 1.0768500273968438,
+      "p1": 0.4165653063159072,
+      "p2": 0.33589807243254005,
+      "component_varieties": [
+        "HOROZ",
+        "HOROZ"
+      ],
+      "log_density_percentile": 9.073287797673988
+    },
+    {
+      "row_id": 12412,
+      "variety": "DERMASON",
+      "entropy": 1.0747130001491196,
+      "p1": 0.3903274589536582,
+      "p2": 0.3804049843282176,
+      "component_varieties": [
+        "DERMASON",
+        "DERMASON"
+      ],
+      "log_density_percentile": 62.276167620454125
+    },
+    {
+      "row_id": 8293,
+      "variety": "SIRA",
+      "entropy": 1.0677593420018945,
+      "p1": 0.5723101850794686,
+      "p2": 0.22763865259239005,
+      "component_varieties": [
+        "SIRA",
+        "DERMASON"
+      ],
+      "log_density_percentile": 59.57171866346687
+    },
+    {
+      "row_id": 12104,
+      "variety": "DERMASON",
+      "entropy": 1.0658940557960466,
+      "p1": 0.43299981703399565,
+      "p2": 0.34372744996451743,
+      "component_varieties": [
+        "DERMASON",
+        "DERMASON"
+      ],
+      "log_density_percentile": 10.38397637068488
+    }
+  ],
+  "share_top_probability_below_0.9": 0.19291120546427912,
+  "same_variety_pairs_in_top20": 10,
+  "variety_means": {
+    "BARBUNYA": {
+      "Area": 69676.34437086093,
+      "AspectRation": 1.5458590197969968,
+      "roundness": 0.8001490842008909,
+      "Compactness": 0.804587266776748
+    },
+    "BOMBAY": {
+      "Area": 173356.96889952154,
+      "AspectRation": 1.5829774842387778,
+      "roundness": 0.8644642481025072,
+      "Compactness": 0.7932647877354002
+    },
+    "CALI": {
+      "Area": 75410.6226993865,
+      "AspectRation": 1.7331706529692308,
+      "roundness": 0.8463198530620037,
+      "Compactness": 0.7568145495941168
+    },
+    "DERMASON": {
+      "Area": 32087.836094465983,
+      "AspectRation": 1.4900351115961519,
+      "roundness": 0.9079875873314306,
+      "Compactness": 0.8192281195340685
+    },
+    "HOROZ": {
+      "Area": 53683.86827956989,
+      "AspectRation": 2.026180007299614,
+      "roundness": 0.7946354091619708,
+      "Compactness": 0.7008683852900693
+    },
+    "SEKER": {
+      "Area": 39851.78285009254,
+      "AspectRation": 1.2449143385305137,
+      "roundness": 0.9452632361215133,
+      "Compactness": 0.896934418328756
+    },
+    "SIRA": {
+      "Area": 44775.11901375059,
+      "AspectRation": 1.5699596192012553,
+      "roundness": 0.8848344246024041,
+      "Compactness": 0.7973761007599283
+    }
+  },
+  "bic_15": 83377.69098232758
+}
