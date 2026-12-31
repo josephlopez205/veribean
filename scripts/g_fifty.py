@@ -62,7 +62,8 @@ for a, m in zip(ax, ("accuracy", "macro_f1")):
         v = R[R.strategy == s][m]
         a.scatter(v, i + np.linspace(-.2, .2, len(v)), s=12, color="#2a6f97", alpha=.6)
         a.plot([v.mean()] * 2, [i - .3, i + .3], color="#d1603d", lw=2)
-    a.axvline(full[m], ls="--", color="black", lw=.8); a.set(yticks=range(4), yticklabels=order, xlabel=m.replace("_", "-") + " on test (dashed: all labels)")
+    a.axvline(full[m], ls="--", color="black", lw=.8); a.set(yticks=range(4), yticklabels=order, xlabel={"accuracy": "Accuracy", "macro_f1": "Macro-F1"}[m] + " on test (dashed: all labels)")
+for a in ax: a.xaxis.set_major_locator(plt.MaxNLocator(5))
 ax[0].invert_yaxis(); fig.tight_layout(); save_fig(fig, "g_fifty")
 save_result("part_g", {"summary": {s: {c: {"mean": agg.loc[s, (c, "mean")], "sd": agg.loc[s, (c, "std")]} for c in agg.columns.levels[0]} for s in order},
                        "all_labels": full, "paired_vs_random": paired, "runs": R.to_dict("records"),

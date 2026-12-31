@@ -1,0 +1,1014 @@
+{
+  "novelty_mean": {
+    "BARBUNYA": {
+      "Area only": {
+        "ap": 0.5896959703166548,
+        "auc": 0.8414988944489702,
+        "precision": 0.10526315789473684,
+        "recall": 0.0045385779122541605,
+        "false_alarm": 0.020867430441898527,
+        "prevalence": 0.3510355815188529
+      },
+      "Gaussian mixture": {
+        "ap": 0.9353216905945615,
+        "auc": 0.9640892141302544,
+        "precision": 0.9421943666189158,
+        "recall": 0.7065052950075643,
+        "false_alarm": 0.023404255319148935,
+        "prevalence": 0.3510355815188529
+      },
+      "Isolation forest": {
+        "ap": 0.7033453571568717,
+        "auc": 0.8789489713299543,
+        "precision": 0.5675514355762412,
+        "recall": 0.055370650529500756,
+        "false_alarm": 0.021358428805237317,
+        "prevalence": 0.3510355815188529
+      },
+      "Local outlier factor": {
+        "ap": 0.9447332387417265,
+        "auc": 0.9599380123851426,
+        "precision": 0.9507434944237918,
+        "recall": 0.7738275340393344,
+        "false_alarm": 0.021685761047463174,
+        "prevalence": 0.3510355815188529
+      },
+      "One-class SVM": {
+        "ap": 0.7273721378240574,
+        "auc": 0.8068092905903121,
+        "precision": 0.8830897703549061,
+        "recall": 0.3199697428139183,
+        "false_alarm": 0.022913256955810146,
+        "prevalence": 0.3510355815188529
+      },
+      "PCA error": {
+        "ap": 0.8160921159128558,
+        "auc": 0.873240465396129,
+        "precision": 0.9176646706586826,
+        "recall": 0.4636913767019667,
+        "false_alarm": 0.022504091653027823,
+        "prevalence": 0.3510355815188529
+      }
+    },
+    "BOMBAY": {
+      "Area only": {
+        "ap": 0.9999999999999999,
+        "auc": 1.0,
+        "precision": 0.925531914893617,
+        "recall": 1.0,
+        "false_alarm": 0.016122840690978888,
+        "prevalence": 0.16693316277582348
+      },
+      "Gaussian mixture": {
+        "ap": 0.9999888613771187,
+        "auc": 0.9999977938094293,
+        "precision": 0.9125996678119183,
+        "recall": 1.0,
+        "false_alarm": 0.019193857965451054,
+        "prevalence": 0.16693316277582348
+      },
+      "Isolation forest": {
+        "ap": 0.9829839068379675,
+        "auc": 0.9983678602157655,
+        "precision": 0.9040329230741497,
+        "recall": 0.9996168582375479,
+        "false_alarm": 0.02126679462571977,
+        "prevalence": 0.16693316277582348
+      },
+      "Local outlier factor": {
+        "ap": 0.9999631937680689,
+        "auc": 0.9999926460314308,
+        "precision": 0.90625,
+        "recall": 1.0,
+        "false_alarm": 0.02072936660268714,
+        "prevalence": 0.16693316277582348
+      },
+      "One-class SVM": {
+        "ap": 0.9999818243945705,
+        "auc": 0.9999963230157154,
+        "precision": 0.9046793760831889,
+        "recall": 1.0,
+        "false_alarm": 0.02111324376199616,
+        "prevalence": 0.16693316277582348
+      },
+      "PCA error": {
+        "ap": 0.9999999999999999,
+        "auc": 1.0,
+        "precision": 0.8969072164948454,
+        "recall": 1.0,
+        "false_alarm": 0.023032629558541268,
+        "prevalence": 0.16693316277582348
+      }
+    },
+    "CALI": {
+      "Area only": {
+        "ap": 0.7665779815860022,
+        "auc": 0.9128884558053081,
+        "precision": 0.6165413533834586,
+        "recall": 0.05030674846625767,
+        "false_alarm": 0.02140159462861939,
+        "prevalence": 0.4061799152753551
+      },
+      "Gaussian mixture": {
+        "ap": 0.8721409382425114,
+        "auc": 0.9305748540917389,
+        "precision": 0.9177929315548642,
+        "recall": 0.3159509202453988,
+        "false_alarm": 0.019051615610574908,
+        "prevalence": 0.4061799152753551
+      },
+      "Isolation forest": {
+        "ap": 0.5402770838569113,
+        "auc": 0.7414406751298179,
+        "precision": 0.24011894568935022,
+        "recall": 0.0098159509202454,
+        "false_alarm": 0.021233738984473352,
+        "prevalence": 0.4061799152753551
+      },
+      "Local outlier factor": {
+        "ap": 0.8385150601170072,
+        "auc": 0.9091108027464478,
+        "precision": 0.9054820415879017,
+        "recall": 0.29386503067484665,
+        "false_alarm": 0.0209819555182543,
+        "prevalence": 0.4061799152753551
+      },
+      "One-class SVM": {
+        "ap": 0.5545091448033195,
+        "auc": 0.6095446014586965,
+        "precision": 0.7815126050420168,
+        "recall": 0.11411042944785275,
+        "false_alarm": 0.021821233738984473,
+        "prevalence": 0.4061799152753551
+      },
+      "PCA error": {
+        "ap": 0.5879723962448918,
+        "auc": 0.7196494082573649,
+        "precision": 0.711864406779661,
+        "recall": 0.07730061349693251,
+        "false_alarm": 0.02140159462861939,
+        "prevalence": 0.4061799152753551
+      }
+    },
+    "DERMASON": {
+      "Area only": {
+        "ap": 0.774822624168791,
+        "auc": 0.7220495628877608,
+        "precision": 0.5632183908045977,
+        "recall": 0.013818386914833615,
+        "false_alarm": 0.019,
+        "prevalence": 0.6393797331410025
+      },
+      "Gaussian mixture": {
+        "ap": 0.9171513347995855,
+        "auc": 0.8370918781725887,
+        "precision": 0.9768114362846505,
+        "recall": 0.5225042301184433,
+        "false_alarm": 0.0219,
+        "prevalence": 0.6393797331410025
+      },
+      "Isolation forest": {
+        "ap": 0.7510266725860932,
+        "auc": 0.6888813310772701,
+        "precision": 0.5630435661556226,
+        "recall": 0.017089678510998307,
+        "false_alarm": 0.0231,
+        "prevalence": 0.6393797331410025
+      },
+      "Local outlier factor": {
+        "ap": 0.9400866404362975,
+        "auc": 0.8867220812182741,
+        "precision": 0.9804022692109334,
+        "recall": 0.5360970107163,
+        "false_alarm": 0.019,
+        "prevalence": 0.6393797331410025
+      },
+      "One-class SVM": {
+        "ap": 0.9487183710529177,
+        "auc": 0.9228577270163565,
+        "precision": 0.9765903307888041,
+        "recall": 0.5411731528482797,
+        "false_alarm": 0.023,
+        "prevalence": 0.6393797331410025
+      },
+      "PCA error": {
+        "ap": 0.8917589640217467,
+        "auc": 0.8395984207557812,
+        "precision": 0.9578503688092729,
+        "recall": 0.2563451776649746,
+        "false_alarm": 0.02,
+        "prevalence": 0.6393797331410025
+      }
+    },
+    "HOROZ": {
+      "Area only": {
+        "ap": 0.5506570752635502,
+        "auc": 0.6965252759488546,
+        "precision": 0.0,
+        "recall": 0.0,
+        "false_alarm": 0.019683354728284124,
+        "prevalence": 0.4431736954967834
+      },
+      "Gaussian mixture": {
+        "ap": 0.962974213895482,
+        "auc": 0.974612659369378,
+        "precision": 0.9705067925504502,
+        "recall": 0.798494623655914,
+        "false_alarm": 0.019341035515618315,
+        "prevalence": 0.4431736954967834
+      },
+      "Isolation forest": {
+        "ap": 0.8472522980411838,
+        "auc": 0.9184080316185165,
+        "precision": 0.8396196562390671,
+        "recall": 0.1529032258064516,
+        "false_alarm": 0.022849807445442877,
+        "prevalence": 0.4431736954967834
+      },
+      "Local outlier factor": {
+        "ap": 0.9685438587341079,
+        "auc": 0.9726386185763385,
+        "precision": 0.9719178082191781,
+        "recall": 0.7629032258064516,
+        "false_alarm": 0.017543859649122806,
+        "prevalence": 0.4431736954967834
+      },
+      "One-class SVM": {
+        "ap": 0.9273788525794,
+        "auc": 0.9223222953791508,
+        "precision": 0.9632248939179632,
+        "recall": 0.7322580645161291,
+        "false_alarm": 0.022250748823277707,
+        "prevalence": 0.4431736954967834
+      },
+      "PCA error": {
+        "ap": 0.9579574038813072,
+        "auc": 0.9593293488113148,
+        "precision": 0.9688535453943009,
+        "recall": 0.7860215053763441,
+        "false_alarm": 0.02011125374411639,
+        "prevalence": 0.4431736954967834
+      }
+    },
+    "SEKER": {
+      "Area only": {
+        "ap": 0.31229573548784345,
+        "auc": 0.17639825876503074,
+        "precision": 0.0,
+        "recall": 0.0,
+        "false_alarm": 0.019539730785931395,
+        "prevalence": 0.4681293302540416
+      },
+      "Gaussian mixture": {
+        "ap": 0.9258288321205745,
+        "auc": 0.9357011221287264,
+        "precision": 0.9584456087328549,
+        "recall": 0.5343857918105575,
+        "false_alarm": 0.020234476769431176,
+        "prevalence": 0.4681293302540416
+      },
+      "Isolation forest": {
+        "ap": 0.7554380456326621,
+        "auc": 0.8374436638168057,
+        "precision": 0.7260977544367286,
+        "recall": 0.06877158362111495,
+        "false_alarm": 0.022405557967867997,
+        "prevalence": 0.4681293302540416
+      },
+      "Local outlier factor": {
+        "ap": 0.9508348212972053,
+        "auc": 0.9543835168345014,
+        "precision": 0.9662209711470795,
+        "recall": 0.6773556980759744,
+        "false_alarm": 0.020842379504993486,
+        "prevalence": 0.4681293302540416
+      },
+      "One-class SVM": {
+        "ap": 0.9407615848911312,
+        "auc": 0.9531847629729868,
+        "precision": 0.9619799139167863,
+        "recall": 0.6615688209176123,
+        "false_alarm": 0.02301346070343031,
+        "prevalence": 0.4681293302540416
+      },
+      "PCA error": {
+        "ap": 0.9692104038788393,
+        "auc": 0.9640767999355637,
+        "precision": 0.9707401032702238,
+        "recall": 0.8347311297483967,
+        "false_alarm": 0.02214502822405558,
+        "prevalence": 0.4681293302540416
+      }
+    },
+    "SIRA": {
+      "Area only": {
+        "ap": 0.45760822293241576,
+        "auc": 0.4176324013970004,
+        "precision": 0.0,
+        "recall": 0.0,
+        "false_alarm": 0.018790100824931256,
+        "prevalence": 0.5471149854711499
+      },
+      "Gaussian mixture": {
+        "ap": 0.7455485359073114,
+        "auc": 0.7653829650513443,
+        "precision": 0.50603499163407,
+        "recall": 0.022003034901365702,
+        "false_alarm": 0.01860678276810266,
+        "prevalence": 0.5471149854711499
+      },
+      "Isolation forest": {
+        "ap": 0.43172939022769957,
+        "auc": 0.348437102295092,
+        "precision": 0.028428388376627246,
+        "recall": 0.0005311077389984826,
+        "false_alarm": 0.021814848762603114,
+        "prevalence": 0.5471149854711499
+      },
+      "Local outlier factor": {
+        "ap": 0.840922741299937,
+        "auc": 0.8455173310671253,
+        "precision": 0.8947368421052632,
+        "recall": 0.13543247344461304,
+        "false_alarm": 0.01924839596700275,
+        "prevalence": 0.5471149854711499
+      },
+      "One-class SVM": {
+        "ap": 0.44429358200715957,
+        "auc": 0.36337276016073017,
+        "precision": 0.0625,
+        "recall": 0.0011380880121396055,
+        "false_alarm": 0.020623281393217233,
+        "prevalence": 0.5471149854711499
+      },
+      "PCA error": {
+        "ap": 0.4642793555935289,
+        "auc": 0.3886334111762816,
+        "precision": 0.2631578947368421,
+        "recall": 0.005690440060698027,
+        "false_alarm": 0.01924839596700275,
+        "prevalence": 0.5471149854711499
+      }
+    }
+  },
+  "novelty_sd": {
+    "BARBUNYA": {
+      "Area only": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "Gaussian mixture": {
+        "ap": 0.007321783764422258,
+        "auc": 0.0015656084076754253,
+        "precision": 0.0044248143383632445,
+        "recall": 0.031384994607752965,
+        "false_alarm": 0.001306769183524658
+      },
+      "Isolation forest": {
+        "ap": 0.011155192030814184,
+        "auc": 0.004325677580267002,
+        "precision": 0.0953132351554549,
+        "recall": 0.019843847416367594,
+        "false_alarm": 0.0010188133877241188
+      },
+      "Local outlier factor": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "One-class SVM": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "PCA error": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      }
+    },
+    "BOMBAY": {
+      "Area only": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "Gaussian mixture": {
+        "ap": 2.4906717937989622e-05,
+        "auc": 4.933192087494088e-06,
+        "precision": 0.003736341166565636,
+        "recall": 0.0,
+        "false_alarm": 0.0009002717389296399
+      },
+      "Isolation forest": {
+        "ap": 0.014930739293207318,
+        "auc": 0.0012218933137477807,
+        "precision": 0.004285886106920467,
+        "recall": 0.0008567310258619848,
+        "false_alarm": 0.0010371789701425177
+      },
+      "Local outlier factor": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "One-class SVM": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "PCA error": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      }
+    },
+    "CALI": {
+      "Area only": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "Gaussian mixture": {
+        "ap": 0.009539168801302338,
+        "auc": 0.005164328133080177,
+        "precision": 0.01119638920417827,
+        "recall": 0.04920995001265148,
+        "false_alarm": 0.0010106248072842886
+      },
+      "Isolation forest": {
+        "ap": 0.014860292845348845,
+        "auc": 0.014175628949079134,
+        "precision": 0.00602847366076309,
+        "recall": 0.0007513772217126312,
+        "false_alarm": 0.0013136782075114175
+      },
+      "Local outlier factor": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "One-class SVM": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "PCA error": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      }
+    },
+    "DERMASON": {
+      "Area only": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "Gaussian mixture": {
+        "ap": 0.005183743075981696,
+        "auc": 0.009845151840672098,
+        "precision": 0.0028285867246608592,
+        "recall": 0.04004531986001291,
+        "false_alarm": 0.002329162939770424
+      },
+      "Isolation forest": {
+        "ap": 0.010673263374394986,
+        "auc": 0.012981449207980954,
+        "precision": 0.04914183454549335,
+        "recall": 0.0035481479949355005,
+        "false_alarm": 0.001083974169433941
+      },
+      "Local outlier factor": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "One-class SVM": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "PCA error": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      }
+    },
+    "HOROZ": {
+      "Area only": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "Gaussian mixture": {
+        "ap": 0.0061151087500893675,
+        "auc": 0.0019909591054571465,
+        "precision": 0.004612844215174418,
+        "recall": 0.026336953170858,
+        "false_alarm": 0.003333769992431743
+      },
+      "Isolation forest": {
+        "ap": 0.009694500407297087,
+        "auc": 0.003967239662937439,
+        "precision": 0.024749315565938984,
+        "recall": 0.02314826762215286,
+        "false_alarm": 0.0012327651083344404
+      },
+      "Local outlier factor": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "One-class SVM": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "PCA error": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      }
+    },
+    "SEKER": {
+      "Area only": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "Gaussian mixture": {
+        "ap": 0.006693107101320857,
+        "auc": 0.0035367816802252326,
+        "precision": 0.003646896060240809,
+        "recall": 0.06310837619501404,
+        "false_alarm": 0.0010457311835685877
+      },
+      "Isolation forest": {
+        "ap": 0.011982764291519076,
+        "auc": 0.01535669876210432,
+        "precision": 0.039127118473026426,
+        "recall": 0.0122423867045239,
+        "false_alarm": 0.0009513201172473578
+      },
+      "Local outlier factor": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "One-class SVM": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "PCA error": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      }
+    },
+    "SIRA": {
+      "Area only": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "Gaussian mixture": {
+        "ap": 0.020781787797729042,
+        "auc": 0.009190807882646807,
+        "precision": 0.23140203309477567,
+        "recall": 0.017311994247503237,
+        "false_alarm": 0.0006950389957884111
+      },
+      "Isolation forest": {
+        "ap": 0.00640708390431436,
+        "auc": 0.017021328362513216,
+        "precision": 0.010603036560732386,
+        "recall": 0.0002077854922250251,
+        "false_alarm": 0.0006148674548578717
+      },
+      "Local outlier factor": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "One-class SVM": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      },
+      "PCA error": {
+        "ap": NaN,
+        "auc": NaN,
+        "precision": NaN,
+        "recall": NaN,
+        "false_alarm": NaN
+      }
+    }
+  },
+  "anomaly_mean": {
+    "Area only": {
+      "ap": 0.8936469327698628,
+      "auc": 0.9994411394611072,
+      "precision": 0.49429657794676807,
+      "recall": 1.0,
+      "false_alarm": 0.010214269257353506
+    },
+    "Gaussian mixture": {
+      "ap": 0.056211205033416464,
+      "auc": 0.9153641750308672,
+      "precision": 0.05019011406844106,
+      "recall": 0.10153846153846154,
+      "false_alarm": 0.01918439443975117
+    },
+    "Isolation forest": {
+      "ap": 0.9234691931504242,
+      "auc": 0.9987783048684669,
+      "precision": 0.4836501901140684,
+      "recall": 0.9784615384615385,
+      "false_alarm": 0.010429306504876737
+    },
+    "Local outlier factor": {
+      "ap": 0.01862870659081102,
+      "auc": 0.5171859658657907,
+      "precision": 0.033460076045627375,
+      "recall": 0.06769230769230769,
+      "false_alarm": 0.019522310114430536
+    },
+    "One-class SVM": {
+      "ap": 0.1489063111393699,
+      "auc": 0.8943056482723175,
+      "precision": 0.1802281368821293,
+      "recall": 0.3646153846153847,
+      "false_alarm": 0.01655786805928884
+    },
+    "PCA error": {
+      "ap": 0.06083005528637055,
+      "auc": 0.8593215692992976,
+      "precision": 0.09581749049429658,
+      "recall": 0.19384615384615386,
+      "false_alarm": 0.01826280623608018
+    }
+  },
+  "anomaly_sd": {
+    "Area only": {
+      "ap": 0.0067420534691921144,
+      "auc": 2.565225669673118e-05,
+      "precision": 0.0,
+      "recall": 0.0,
+      "false_alarm": 0.0
+    },
+    "Gaussian mixture": {
+      "ap": 0.005429285784498141,
+      "auc": 0.006676252857920884,
+      "precision": 0.011532890409203878,
+      "recall": 0.023331924443235542,
+      "false_alarm": 0.00023294295197147822
+    },
+    "Isolation forest": {
+      "ap": 0.02047033839238415,
+      "auc": 0.0004569078462151449,
+      "precision": 0.009841961296992245,
+      "recall": 0.019911044777761212,
+      "false_alarm": 0.00019878932655778716
+    },
+    "Local outlier factor": {
+      "ap": 0.00425161628284313,
+      "auc": 0.044753144183934196,
+      "precision": 0.0056396946669929,
+      "recall": 0.011409536133993332,
+      "false_alarm": 0.00011391135069650074
+    },
+    "One-class SVM": {
+      "ap": 0.011276193244382346,
+      "auc": 0.008869736501810844,
+      "precision": 0.0074120109085999645,
+      "recall": 0.014995068222783037,
+      "false_alarm": 0.00014970884486305207
+    },
+    "PCA error": {
+      "ap": 0.005619437773569793,
+      "auc": 0.01007739302382513,
+      "precision": 0.012143512868951567,
+      "recall": 0.024567260650263562,
+      "false_alarm": 0.00024527639079442774
+    }
+  },
+  "components": {
+    "1": {
+      "ap": {
+        "mean": 0.7096266962341262,
+        "sd": 0.005641339007541953
+      },
+      "auc": {
+        "mean": 0.9971885652171345,
+        "sd": 0.000143373852882739
+      },
+      "precision": {
+        "mean": 0.47680608365019006,
+        "sd": 0.005101295766159206
+      },
+      "recall": {
+        "mean": 0.9646153846153845,
+        "sd": 0.010320313742306788
+      },
+      "false_alarm": {
+        "mean": 0.010567544735427387,
+        "sd": 0.00010303669353351371
+      },
+      "bombay_captured": {
+        "mean": 0.009885179834233138,
+        "sd": 0.0
+      }
+    },
+    "2": {
+      "ap": {
+        "mean": 0.4414419995603705,
+        "sd": 0.005130035487243001
+      },
+      "auc": {
+        "mean": 0.9907674584842237,
+        "sd": 0.00013431379370397448
+      },
+      "precision": {
+        "mean": 0.37718631178707224,
+        "sd": 0.0073138342439815025
+      },
+      "recall": {
+        "mean": 0.763076923076923,
+        "sd": 0.014796449278208697
+      },
+      "false_alarm": {
+        "mean": 0.012579678980109055,
+        "sd": 0.00014772585870264447
+      },
+      "bombay_captured": {
+        "mean": 0.024035817083638944,
+        "sd": 2.5860686321273965e-05
+      }
+    },
+    "3": {
+      "ap": {
+        "mean": 0.2788614643004037,
+        "sd": 0.08806116577826792
+      },
+      "auc": {
+        "mean": 0.9829026483845622,
+        "sd": 0.00457042072075828
+      },
+      "precision": {
+        "mean": 0.2813688212927757,
+        "sd": 0.05884329863324014
+      },
+      "recall": {
+        "mean": 0.5692307692307692,
+        "sd": 0.11904451954263201
+      },
+      "false_alarm": {
+        "mean": 0.014515014207818139,
+        "sd": 0.0011885252699901819
+      },
+      "bombay_captured": {
+        "mean": 0.038446277907965135,
+        "sd": 0.007679018851333969
+      }
+    },
+    "5": {
+      "ap": {
+        "mean": 0.18654203560602553,
+        "sd": 0.03053045713798077
+      },
+      "auc": {
+        "mean": 0.9714799170570616,
+        "sd": 0.010488833290068592
+      },
+      "precision": {
+        "mean": 0.19391634980988592,
+        "sd": 0.031354415403936575
+      },
+      "recall": {
+        "mean": 0.3923076923076923,
+        "sd": 0.06343239424027168
+      },
+      "false_alarm": {
+        "mean": 0.01628139159818754,
+        "sd": 0.000633300917843126
+      },
+      "bombay_captured": {
+        "mean": 0.07466942790676137,
+        "sd": 0.008821861835775865
+      }
+    },
+    "8": {
+      "ap": {
+        "mean": 0.049216970019880825,
+        "sd": 0.008483073745433266
+      },
+      "auc": {
+        "mean": 0.9014602446934832,
+        "sd": 0.015453483512783419
+      },
+      "precision": {
+        "mean": 0.04258555133079848,
+        "sd": 0.006247785827055129
+      },
+      "recall": {
+        "mean": 0.08615384615384616,
+        "sd": 0.012639751327042297
+      },
+      "false_alarm": {
+        "mean": 0.019337992473696337,
+        "sd": 0.00012619366197031843
+      },
+      "bombay_captured": {
+        "mean": 0.7445855757906169,
+        "sd": 0.12991056681228155
+      }
+    },
+    "10": {
+      "ap": {
+        "mean": 0.05725735629189612,
+        "sd": 0.00947095473714456
+      },
+      "auc": {
+        "mean": 0.9135558535619974,
+        "sd": 0.017026721339231415
+      },
+      "precision": {
+        "mean": 0.04714828897338404,
+        "sd": 0.006907187119614052
+      },
+      "recall": {
+        "mean": 0.09538461538461539,
+        "sd": 0.013973770865065346
+      },
+      "false_alarm": {
+        "mean": 0.019245833653329235,
+        "sd": 0.00013951234255882755
+      },
+      "bombay_captured": {
+        "mean": 0.6674218586112859,
+        "sd": 0.1869974864718295
+      }
+    },
+    "15": {
+      "ap": {
+        "mean": 0.056211205033416464,
+        "sd": 0.005429285784498141
+      },
+      "auc": {
+        "mean": 0.9153641750308672,
+        "sd": 0.006676252857920884
+      },
+      "precision": {
+        "mean": 0.05019011406844106,
+        "sd": 0.011532890409203878
+      },
+      "recall": {
+        "mean": 0.10153846153846154,
+        "sd": 0.023331924443235542
+      },
+      "false_alarm": {
+        "mean": 0.01918439443975117,
+        "sd": 0.00023294295197147822
+      },
+      "bombay_captured": {
+        "mean": 0.9340315049526244,
+        "sd": 0.012009061031589328
+      }
+    },
+    "20": {
+      "ap": {
+        "mean": 0.06251202663690694,
+        "sd": 0.00707913396995209
+      },
+      "auc": {
+        "mean": 0.9200714821619513,
+        "sd": 0.009884289709050247
+      },
+      "precision": {
+        "mean": 0.05551330798479087,
+        "sd": 0.00576644520460194
+      },
+      "recall": {
+        "mean": 0.1123076923076923,
+        "sd": 0.01166596222161777
+      },
+      "false_alarm": {
+        "mean": 0.019076875815989554,
+        "sd": 0.00011647147598573915
+      },
+      "bombay_captured": {
+        "mean": 0.9737662025143269,
+        "sd": 0.02949321970139396
+      }
+    },
+    "30": {
+      "ap": {
+        "mean": 0.06914232938139264,
+        "sd": 0.00292081307469273
+      },
+      "auc": {
+        "mean": 0.9303897254730524,
+        "sd": 0.004924400662863651
+      },
+      "precision": {
+        "mean": 0.05399239543726235,
+        "sd": 0.009467604257025653
+      },
+      "recall": {
+        "mean": 0.10923076923076924,
+        "sd": 0.019153691689213437
+      },
+      "false_alarm": {
+        "mean": 0.019107595422778588,
+        "sd": 0.00019122801010657678
+      },
+      "bombay_captured": {
+        "mean": 0.9571185178044013,
+        "sd": 0.07150778976954193
+      }
+    }
+  },
+  "mean_ap": {
+    "Local outlier factor": 0.9262285077706215,
+    "Gaussian mixture": 0.9084220581338779,
+    "PCA error": 0.8124672342190242,
+    "One-class SVM": 0.7918593567932223,
+    "Isolation forest": 0.7160075363341986,
+    "Area only": 0.6359510871078938
+  },
+  "mean_auc": {
+    "Area only": 0.6809989784647036,
+    "Gaussian mixture": 0.9153500695362086,
+    "Isolation forest": 0.773132519354746,
+    "Local outlier factor": 0.932614715551323,
+    "One-class SVM": 0.7968696800848498,
+    "PCA error": 0.8206468363332051
+  },
+  "recommended": "Local outlier factor",
+  "order_hard_to_easy": [
+    "SIRA",
+    "SEKER",
+    "CALI",
+    "DERMASON",
+    "BARBUNYA",
+    "HOROZ",
+    "BOMBAY"
+  ]
+}
