@@ -19,7 +19,7 @@ pip install -r requirements.txt
 python run_all.py
 ```
 
-This downloads the data (not stored here), checks its SHA-256, runs the tests and all parts, and rebuilds the paper. It takes about RUNTIME on a four-core laptop. All seeds are fixed. To compare the new numbers with the committed ones, run `python scripts/check_reproduction.py`.
+This downloads the data (not stored here), checks its SHA-256, runs the tests and all parts, and rebuilds the paper. It takes about 20 minutes on a four-core laptop. All seeds are fixed. To compare the new numbers with the committed ones, run `python scripts/check_reproduction.py`.
 
 Library versions are pinned in [requirements.txt](requirements.txt): NumPy 1.26.4, pandas 2.3.3, SciPy 1.16.3, scikit-learn 1.9.0, Matplotlib 3.10.9.
 

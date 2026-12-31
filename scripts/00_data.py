@@ -46,7 +46,7 @@ y.to_csv(PROC / "labels_locked.csv")
 
 dev, test = train_test_split(X.index.to_numpy(), test_size=0.2, random_state=SEED, stratify=y)
 for name, ids in (("dev", dev), ("test", test)):
-    pd.Series(sorted(ids), name="row_id").to_csv(SPLITS / f"{name}_ids.csv", index=False)
+    pd.Series(sorted(ids), name="row_id").to_csv(SPLITS / f"{name}_ids.csv", index=False, lineterminator="\n")
 save_result("data", {
     "url": URL, "sha256": digest, "rows_raw": len(df), "duplicates_removed": int(dup.sum()),
     "duplicate_groups_with_conflicting_labels": conflict, "rows_used": len(X),

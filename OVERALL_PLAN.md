@@ -72,7 +72,7 @@ A rejected hypothesis is a valid result. Report it as clearly as a supported one
 - [x] Compare the five labelling strategies over 10+ seeds
 - [ ] Optional bonus: autoencoder against PCA (skipped by choice)
 - [x] Write the report (at most 10 pages) and the page for the cooperative
-- [ ] Run everything from a clean environment
+- [x] Run everything from a clean environment
 - [x] Complete the handoff in Section 7
 
 **Done when:** a clean run reproduces every number in the report.
