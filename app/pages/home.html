@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VeriBean: seed lot screening</title>
+<meta name="description" content="Upload the measurements of a bean sample and see whether the lot is pure enough to accept.">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/static/fonts/shoulders.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/style.css">
+<script type="module" src="/static/home.js"></script>
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="/">VeriBean</a><nav aria-label="Main"><a href="/check">Check a lot</a><a href="/evidence">How well it works</a><a href="/business">Is it worth it?</a></nav></header>
+<main id="main">
+
+<section class="story" id="story" aria-label="How a lot is screened">
+<div class="stage">
+<canvas id="beans" aria-hidden="true"></canvas>
+<div class="caption on" data-scene="0">
+<h1>Is this lot really Dermason?</h1>
+<p>A quality manager has to decide. Here are 400 beans from one delivery, each drawn from the length and width of a real grain. Some are a different variety.</p>
+<p><strong>Tap the beans that you think don’t belong,</strong> then scroll to see the answer.</p>
+<p class="acts"><a class="btn" href="/check">Check your own lot</a> <span id="picks" role="status"></span></p>
+</div>
+<div class="caption" data-scene="1">
+<h2>Sixteen measurements give each bean away</h2>
+<p>VeriBean compares area, length, roundness and 13 other measurements with 8,125 grains whose variety is known.</p>
+<p id="score"></p>
+</div>
+<div class="caption" data-scene="2">
+<h2>Now the lot has an inventory</h2>
+<p>Only <span data-f="own"></span> of the 400 look like Dermason. Some of the rest are real Dermason that the model misread, so a raw count would be unfair to the grower.</p>
+<p>VeriBean knows how often it makes each mistake, and corrects the purity for it.</p>
+</div>
+<div class="caption" data-scene="3">
+<h2 id="verdict"></h2>
+<div class="gauge" id="gauge"></div>
+<p id="why"></p>
+<p>The expert gets <span data-f="flagged"></span> beans to look at in place of 400. In this lot they include <span data-f="caught"></span> of the <span data-f="foreign"></span> strays, plus <span data-f="extra"></span> good beans flagged by mistake.</p>
+<p class="acts"><a class="btn" href="/check?sample=mixed">Open the full report</a></p>
+</div>
+<p class="hint" id="hint">Scroll</p>
+</div>
+</section>
+
+<section class="wrap rules">
+<h2>One target, three possible answers</h2>
+<p class="lead">The tool reports a range because a sample can’t show the exact purity. Where that range falls against your target decides the recommendation. A person always makes the final call.</p>
+<div class="three">
+<div><div class="mini accept"><i></i></div><h3>Accept</h3><p>The whole range meets the target, and few beans look unfamiliar.</p></div>
+<div><div class="mini inspect"><i></i></div><h3>Inspect</h3><p>The range includes the target, or too many beans resemble no known variety.</p></div>
+<div><div class="mini reject"><i></i></div><h3>Reject</h3><p>Even the top of the range misses the target.</p></div>
+</div>
+</section>
+
+<section class="wrap lots">
+<h2>Try it with a ready-made lot</h2>
+<div class="lotlist">
+<a href="/check?sample=pure"><canvas data-lot="pure_seker"></canvas><b>A pure lot</b><span>400 Seker grains and nothing else</span></a>
+<a href="/check?sample=mixed"><canvas data-lot="mixed_dermason"></canvas><b>A mixed lot</b><span>Dermason with 15% other varieties</span></a>
+<a href="/check?sample=unfamiliar"><canvas data-lot="unfamiliar_horoz"></canvas><b>An unknown bean</b><span>Horoz with 7% of a made-up giant bean</span></a>
+</div>
+</section>
+
+<section class="wrap honest">
+<h2>What it can’t do yet</h2>
+<p>It handles seven varieties, photographed the way the original dataset was. It doesn’t see cracks, moisture or disease. Pure Barbunya lots nearly always come back as “inspect”, because the model confuses Barbunya with Cali. An unknown bean shaped like Sira or Cali usually goes unnoticed.</p>
+<p><a href="/evidence">See every test result, by variety</a></p>
+</section>
+
+</main>
+<footer class="foot">
+<p>Class prototype. Every lot shown here is simulated, so do not use the results to buy or refuse seed.</p>
+<p>Bean measurements: <a href="https://doi.org/10.24432/C50S4B">UCI Dry Bean dataset</a>, CC BY 4.0. Sample lots are drawn from it, and one contains made-up beans.</p>
+</footer>
+</body>
+</html>

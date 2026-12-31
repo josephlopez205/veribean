@@ -28,7 +28,7 @@ start = time.perf_counter()
 ok = run(["scripts/00_data.py"]) and run(["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests"]) and run(["scripts/a_explore.py"])
 # The scripts below read only the split and the committed decisions, so their order is free.
 ok = ok and together(["f_novelty", "e_select"], min(2, SLOTS), max(1, SLOTS // 2))
-ok = ok and together(["e_extended", "b_select", "d_select", "bde_score", "h_handoff", "g_fifty", "c_segment"], SLOTS, 1)
+ok = ok and together(["e_extended", "b_select", "d_select", "bde_score", "h_handoff", "g_fifty", "c_segment", "product_evaluate", "product_samples"], SLOTS, 1)
 ok = ok and run(["scripts/paper_figures.py"]) and run(["scripts/report.py"])
 print(f"{'Finished' if ok else 'Stopped'} after {(time.perf_counter() - start) / 60:.1f} minutes")
 sys.exit(not ok)

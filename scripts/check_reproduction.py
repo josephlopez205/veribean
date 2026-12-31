@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def walk(a, b, path):
+    if "seconds" in path or (isinstance(a, dict) and "Seconds" in str(a.get("measure"))): return  # run time differs between runs
     if isinstance(a, dict) and isinstance(b, dict) and a.keys() == b.keys():
         for k in a: yield from walk(a[k], b[k], f"{path}.{k}")
     elif isinstance(a, list) and isinstance(b, list) and len(a) == len(b):

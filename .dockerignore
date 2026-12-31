@@ -1,0 +1,7 @@
+*
+!screening
+!models
+!app
+!product/assumptions.json
+!results/product_evaluation.json
+**/__pycache__
