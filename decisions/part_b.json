@@ -1,0 +1,10 @@
+{
+  "part": "B",
+  "choice": "k-means with k = 3, k-means++ and 10 restarts, on the Part A representation.",
+  "k": 3,
+  "n_init": 10,
+  "evidence": "Over k = 2 to 15, k = 3 has the highest mean silhouette (0.406) and the highest bootstrap stability (ARI 0.990). k = 2 and k = 6 are the next best by silhouette, but k = 6 is unstable (0.79). k = 5 is stable but has a lower silhouette (0.359).",
+  "note": "We knew the data holds seven varieties. That is why the choice follows two label-free measures and not our expectation.",
+  "preregistered_diagnostic": "After unlocking, k-means and full-covariance mixtures are also scored at every k from 2 to 15, so that algorithm and k can be separated for RQ1. This does not change the committed model.",
+  "labels_seen": false
+}

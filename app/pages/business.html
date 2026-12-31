@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is it worth it? | VeriBean</title>
+<meta name="description" content="Change the costs and see whether the tool pays for itself.">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/static/fonts/shoulders.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/style.css">
+<script type="module" src="/static/business.js"></script>
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="/">VeriBean</a><nav aria-label="Main"><a href="/check">Check a lot</a><a href="/evidence">How well it works</a><a href="/business" aria-current=page>Is it worth it?</a></nav></header>
+<main id="main">
+
+<div class="wrap doc">
+<h1>Is it worth it?</h1>
+<p class="lead">It depends mostly on what an “inspect” costs you. Every cost below is an assumption, so replace it with your own.</p>
+<div class="biz">
+<form id="inputs" class="panel"></form>
+<div>
+<p class="answer" id="answer" role="status"></p>
+<h2>Average cost per lot</h2>
+<div class="key costs"><span class="c1">Expert time</span><span class="c2">Good lots held up</span><span class="c3">Bad lots accepted</span></div>
+<div id="bars"></div>
+<h2>Which assumption could change the answer?</h2>
+<p>Each bar shows the tool’s net value per lot, against checking by hand, when one input moves from half to one and a half times its value.</p>
+<div id="tornado"></div>
+</div>
+</div>
+<h2>How the figures are worked out</h2>
+<p>Net value per lot is the expert time saved, plus losses avoided on bad lots, minus the cost of good lots held up, minus the cost of bad lots accepted, minus the running cost. Good lots have 0% or 2% foreign grains, and bad lots have 10% or 20%. The rates come from the <a href="/evidence">test on simulated lots</a>.</p>
+</div>
+
+</main>
+<footer class="foot">
+<p>Class prototype. Every lot shown here is simulated, so do not use the results to buy or refuse seed.</p>
+<p>Bean measurements: <a href="https://doi.org/10.24432/C50S4B">UCI Dry Bean dataset</a>, CC BY 4.0. Sample lots are drawn from it, and one contains made-up beans.</p>
+</footer>
+</body>
+</html>

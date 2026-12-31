@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check a lot | VeriBean</title>
+<meta name="description" content="Upload a CSV of grain measurements and get a recommendation with its reason.">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/static/fonts/shoulders.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/style.css">
+<script type="module" src="/static/check.js"></script>
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="/">VeriBean</a><nav aria-label="Main"><a href="/check" aria-current=page>Check a lot</a><a href="/evidence">How well it works</a><a href="/business">Is it worth it?</a></nav></header>
+<main id="main">
+
+<div class="work">
+<form id="form" class="panel">
+<h1>Check a lot</h1>
+<label for="variety">Declared variety</label>
+<select id="variety" required><option value="">Choose one</option><option>Barbunya</option><option>Bombay</option><option>Cali</option><option>Dermason</option><option>Horoz</option><option>Seker</option><option>Sira</option></select>
+<label for="target">Purity target <output id="targetOut">95%</output></label>
+<input id="target" type="range" min="80" max="99" step="0.5" value="95">
+<label for="file">Grain measurements</label>
+<div class="drop" id="drop"><input id="file" type="file" accept=".csv,.txt,text/csv"><p id="fileName">Drop a CSV here or choose a file</p></div>
+<p class="small">One row per grain, with the 16 measurement columns. 400 grains are advised, 100 is the minimum. The file is not stored.</p>
+<button class="btn" type="submit" id="go">Check this lot</button>
+<p class="problem" id="problem" role="alert" hidden></p>
+<fieldset><legend>Or use a sample lot</legend>
+<button type="button" data-sample="pure">Pure Seker</button>
+<button type="button" data-sample="mixed">Mixed Dermason</button>
+<button type="button" data-sample="unfamiliar">Horoz with an unknown bean</button>
+</fieldset>
+<p class="small">To see the file layout, <a href="/samples/pure_seker.csv" download>download a sample CSV</a>.</p>
+</form>
+<div id="report" class="report" aria-live="polite">
+<div class="empty" id="empty"><canvas id="emptyTray" aria-hidden="true"></canvas><p>The report will appear here.</p></div>
+</div>
+</div>
+
+</main>
+<footer class="foot">
+<p>Class prototype. Every lot shown here is simulated, so do not use the results to buy or refuse seed.</p>
+<p>Bean measurements: <a href="https://doi.org/10.24432/C50S4B">UCI Dry Bean dataset</a>, CC BY 4.0. Sample lots are drawn from it, and one contains made-up beans.</p>
+</footer>
+</body>
+</html>

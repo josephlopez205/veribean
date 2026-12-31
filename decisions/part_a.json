@@ -1,0 +1,9 @@
+{
+  "part": "A",
+  "choice": "Remove 68 exact duplicate rows before splitting. Standardise all 16 features, then keep the first 7 principal components (unwhitened). Fit both steps on training rows only.",
+  "scaler": "StandardScaler",
+  "n_components": 7,
+  "evidence": "Seven is the smallest number of components that explains at least 99% of standardised variance (6 give 98.9%, 7 give 99.6%). On all 16 features the correlation matrix has a condition number near 5 million, so a full covariance matrix would be close to singular. Extreme values are the tail of large grains, not errors, so they are kept and not transformed.",
+  "used_in": "Parts B, D, E and G; refitted without the held-out variety in Part F",
+  "labels_seen": false
+}

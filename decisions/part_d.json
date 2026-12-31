@@ -1,0 +1,10 @@
+{
+  "part": "D",
+  "choice": "DBSCAN with eps = 1.4 and min_samples = 10, reported as a negative result. HDBSCAN with min_cluster_size = 100 and min_samples = 10 as the further algorithm.",
+  "dbscan": {"eps": 1.4, "min_samples": 10},
+  "hdbscan": {"min_cluster_size": 100, "min_samples": 10},
+  "knn": {"n_neighbors": 5, "dbscan_cutoff": "eps", "hdbscan_cutoff": "99th percentile of the nearest-neighbour distance among clustered grains"},
+  "evidence": "The k-distance knee for min_samples = 10 is at 1.44. No setting on the 66-cell map gives several sizeable clusters with little noise: a small eps marks most grains as noise and a large eps joins at least 87% of them. HDBSCAN finds the same two groups for every min_cluster_size from 25 to 200.",
+  "noise_policy": "Main score: all noise points count as one extra cluster. Also reported: score on clustered points only.",
+  "labels_seen": false
+}

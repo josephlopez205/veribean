@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How well it works | VeriBean</title>
+<meta name="description" content="Test results on simulated lots, by contamination level and variety.">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/static/fonts/shoulders.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/style.css">
+<script type="module" src="/static/evidence.js"></script>
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="/">VeriBean</a><nav aria-label="Main"><a href="/check">Check a lot</a><a href="/evidence" aria-current=page>How well it works</a><a href="/business">Is it worth it?</a></nav></header>
+<main id="main">
+
+<div class="wrap doc">
+<h1>How well it works</h1>
+<p class="lead">The tool was frozen first and then tested once, on 1,960 simulated lots built from grains it had never seen. No real delivery has been tested.</p>
+<h2>Targets set before the test</h2>
+<div class="scroll"><table id="criteria"></table></div>
+<h2>What it recommends as contamination rises</h2>
+<p>The target is 95% purity. A hand check of all 400 grains, by an expert who never errs, shows the best that a sample this size can do. The area-only rule uses one measurement and the same purity correction.</p>
+<div class="key"><span class="accept">Accept</span><span class="inspect">Inspect</span><span class="reject">Reject</span></div>
+<div id="levels"></div>
+<h2>Results differ by variety</h2>
+<p id="varietyNote"></p>
+<div class="scroll"><table id="varieties"></table></div>
+<h2>Noticing a bean it was never taught</h2>
+<p>For this test, one variety at a time was hidden from the tool and then mixed into other lots. Beans shaped like a known variety slip past the alert, though many of those lots are still held back because their purity looks low.</p>
+<div class="scroll"><table id="unknown"></table></div>
+<h2>Model card</h2>
+<dl class="card">
+<dt>Purpose</dt><dd>Advise a quality manager whether a sample fits its declared variety. It must not reject a lot by itself.</dd>
+<dt>Models</dt><dd>A support vector machine names the variety from 16 measurements. A local outlier factor detector flags beans unlike any training grain.</dd>
+<dt>Training data</dt><dd>8,125 grains from the UCI Dry Bean dataset. Another 2,709 set the alert limit, and 2,709 were kept for the final test.</dd>
+<dt>Purity range</dt><dd>The raw count is corrected with the model’s error rates. The 95% range comes from redrawing both the lot and those rates 2,000 times.</dd>
+<dt>Known limits</dt><dd>Test lots were drawn from a limited set of grains, so they overlap. Real lots will vary more in soil, season, camera and lighting.</dd>
+<dt>Fairness</dt><dd>Growers of Barbunya, Dermason and Sira face more manual inspections than growers of other varieties. No pure lot of any variety was rejected in the test.</dd>
+<dt>Before real use</dt><dd>Recalibrate for the camera, then run the tool beside an expert with no effect on decisions.</dd>
+</dl>
+</div>
+
+</main>
+<footer class="foot">
+<p>Class prototype. Every lot shown here is simulated, so do not use the results to buy or refuse seed.</p>
+<p>Bean measurements: <a href="https://doi.org/10.24432/C50S4B">UCI Dry Bean dataset</a>, CC BY 4.0. Sample lots are drawn from it, and one contains made-up beans.</p>
+</footer>
+</body>
+</html>

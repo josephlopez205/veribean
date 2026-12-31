@@ -1,0 +1,10 @@
+{
+  "part": "E",
+  "choice": "Gaussian mixture with 15 full-covariance components, best of 5 initialisations by likelihood.",
+  "k": 15,
+  "covariance_type": "full",
+  "n_init": 5,
+  "evidence": "Full covariance has the lowest BIC at every k from 2 to 15, and k = 15 has the lowest BIC overall. AIC picks the same model.",
+  "note": "The minimum is at the edge of the allowed range, so 15 is a limit of the search and not an estimate of the number of groups. We keep the BIC rule because choosing a smaller k by eye could be steered by knowing there are seven varieties.",
+  "labels_seen": false
+}

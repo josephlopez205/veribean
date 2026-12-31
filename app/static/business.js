@@ -1,0 +1,21 @@
+import { costs, rates } from "./cost.js";
+const $ = s => document.querySelector(s), D = await (await fetch("/api/evidence")).json(), r = rates(D.evaluation), money = x => (x < 0 ? "−" : "") + "₱" + Math.abs(Math.round(x)).toLocaleString("en");
+const a = { ...D.assumptions, expert_miss_share: 0 };
+const F = [["false_alarm_cost", "Cost of holding up a good lot", "₱", 1], ["missed_lot_cost", "Cost of accepting a bad lot", "₱", 1], ["contaminated_share", "Share of lots that are bad", "%", 100], ["expert_cost_per_hour", "Expert cost per hour", "₱", 1], ["grains_per_hour_by_hand", "Grains an expert checks per hour", "", 1], ["expert_miss_share", "Bad lots an expert misses", "%", 100], ["running_cost_per_lot", "Tool running cost per lot", "₱", 1]];
+for (const [k, name, unit, m] of F) {
+  const l = document.createElement("label"), i = document.createElement("input"), w = document.createElement("span"); l.htmlFor = i.id = k; l.textContent = name + (unit ? ` (${unit})` : ""); Object.assign(i, { type: "number", min: k === "grains_per_hour_by_hand" ? 1 : 0, step: "any", value: +(a[k] * m).toFixed(2) }); if (unit === "%") i.max = 100; w.className = "field"; w.append(l, i);
+  i.oninput = () => { if (i.value !== "" && i.checkValidity()) { a[k] = +i.value / m; render(); } }; $("#inputs").append(w);
+}
+const p = document.createElement("p"); p.className = "small"; p.textContent = "Holding up a good lot is priced as a repeat inspection plus delay. If your expert only checks the 400 grains by hand and the lot moves on, use the cost of that one hand check."; $("#inputs").append(p);
+const swap = document.createElement("button"); swap.type = "button"; swap.textContent = "Price it as one hand check"; swap.onclick = () => { a.false_alarm_cost = Math.round(a.expert_cost_per_hour / a.grains_per_hour_by_hand * a.grains_checked_now); $("#false_alarm_cost").value = a.false_alarm_cost; render(); }; $("#inputs").append(swap);
+function render() {
+  const c = costs(a, r), b = c.breakEven;
+  $("#answer").innerHTML = ""; const s = document.createElement("strong"); s.textContent = c.net >= 0 ? `VeriBean saves ${money(c.net)} per lot over checking by hand.` : `VeriBean costs ${money(-c.net)} more per lot than checking by hand.`;
+  $("#answer").append(s, ` ${b > 0 ? `It pays off when holding up a good lot costs less than ${money(b)}.` : "It would not pay off at any cost of holding up a good lot."} Against no checking at all, it ${c.none.total >= c.tool.total ? "saves" : "costs"} ${money(Math.abs(c.none.total - c.tool.total))} per lot.`);
+  const top = Math.max(c.tool.total, c.byHand.total, c.none.total, 1);
+  $("#bars").replaceChildren(...[["VeriBean", c.tool], ["By hand", c.byHand], ["No check", c.none]].map(([n, o]) => { const d = document.createElement("div"), t = document.createElement("span"), s = document.createElement("div"), v = document.createElement("b"); d.className = "crow"; s.className = "cbar"; t.textContent = n; v.textContent = money(o.total); [["c1", o.time, "expert time and running cost"], ["c2", o.held, "good lots held up"], ["c3", o.missed, "bad lots accepted"]].forEach(([k, x, l]) => { if (x / top < .002) return; const i = document.createElement("i"); i.className = k; i.style.width = 100 * x / top + "%"; i.title = `${n}, ${l}: ${money(x)}`; s.append(i); }); d.append(t, s, v); return d; }));
+  const T = F.filter(([k]) => a[k] > 0).map(([k, n]) => { const v = [.5, 1.5].map(m => costs({ ...a, [k]: a[k] * m }, r).net); return { n, lo: Math.min(...v), hi: Math.max(...v) }; }).sort((x, y) => (y.hi - y.lo) - (x.hi - x.lo));
+  const lo = Math.min(0, ...T.map(t => t.lo)), hi = Math.max(0, ...T.map(t => t.hi)), at = x => 100 * (x - lo) / (hi - lo || 1);
+  $("#tornado").replaceChildren(...T.map(t => { const d = document.createElement("div"), s = document.createElement("span"), g = document.createElement("div"), i = document.createElement("i"), z = document.createElement("em"), v = document.createElement("b"); d.className = "trow"; g.className = "tbar"; s.textContent = t.n; i.style.left = at(t.lo) + "%"; i.style.width = `max(3px, ${at(t.hi) - at(t.lo)}%)`; z.style.left = at(0) + "%"; v.textContent = `${money(t.lo)} to ${money(t.hi)}`; if (t.lo < 0 && t.hi > 0) { i.className = "flips"; v.textContent += " (changes the answer)"; } g.append(i, z); d.append(s, g, v); return d; }));
+}
+render();

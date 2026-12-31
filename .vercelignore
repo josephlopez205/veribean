@@ -1,0 +1,14 @@
+# Only the files that the container needs are uploaded.
+/*
+!/Dockerfile.vercel
+!/.dockerignore
+!/screening
+!/models
+!/app
+!/product
+/product/*
+!/product/assumptions.json
+!/results
+/results/*
+!/results/product_evaluation.json
+__pycache__
