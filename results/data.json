@@ -1,0 +1,29 @@
+{
+  "url": "https://archive.ics.uci.edu/static/public/602/dry+bean+dataset.zip",
+  "sha256": "0a64eff5be87f48c3dbbfc0a12a56c5d5b5167ef8e61cd45d69b3e7c7130c06f",
+  "rows_raw": 13611,
+  "duplicates_removed": 68,
+  "duplicate_groups_with_conflicting_labels": 0,
+  "rows_used": 13543,
+  "n_dev": 10834,
+  "n_test": 2709,
+  "seed": 42,
+  "dtypes": {
+    "Area": "int64",
+    "Perimeter": "float64",
+    "MajorAxisLength": "float64",
+    "MinorAxisLength": "float64",
+    "AspectRation": "float64",
+    "Eccentricity": "float64",
+    "ConvexArea": "int64",
+    "EquivDiameter": "float64",
+    "Extent": "float64",
+    "Solidity": "float64",
+    "roundness": "float64",
+    "Compactness": "float64",
+    "ShapeFactor1": "float64",
+    "ShapeFactor2": "float64",
+    "ShapeFactor3": "float64",
+    "ShapeFactor4": "float64"
+  }
+}
