@@ -111,6 +111,8 @@
     "accuracy": 0.9198966408268734,
     "macro_f1": 0.9309199965896637,
     "dev_accuracy": NaN,
+    "wrong_labels": 0,
+    "wrong_sira_dermason": 0,
     "varieties_seen": 7,
     "propagated_wrong_pct": 0.0,
     "n_train": 10834
@@ -145,6 +147,8 @@
       "accuracy": 0.8390550018456995,
       "macro_f1": 0.847287067942328,
       "dev_accuracy": 0.841709940652819,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -155,6 +159,8 @@
       "accuracy": 0.8464377999261721,
       "macro_f1": 0.8729655747346762,
       "dev_accuracy": 0.859143175074184,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -165,6 +171,8 @@
       "accuracy": 0.861203396087117,
       "macro_f1": 0.8837847587409934,
       "dev_accuracy": 0.8694362017804155,
+      "wrong_labels": 1610,
+      "wrong_sira_dermason": 891,
       "varieties_seen": 7,
       "propagated_wrong_pct": 14.860623961602363,
       "n_train": 10834
@@ -175,6 +183,8 @@
       "accuracy": 0.8471760797342193,
       "macro_f1": 0.8732263938296997,
       "dev_accuracy": 0.8565467359050445,
+      "wrong_labels": 641,
+      "wrong_sira_dermason": 411,
       "varieties_seen": 7,
       "propagated_wrong_pct": 11.809137803979366,
       "n_train": 5428
@@ -185,6 +195,8 @@
       "accuracy": 0.7416020671834626,
       "macro_f1": 0.7242752106954191,
       "dev_accuracy": 0.735070474777448,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -195,6 +207,8 @@
       "accuracy": 0.8667404946474714,
       "macro_f1": 0.8805643715731752,
       "dev_accuracy": 0.8786164688427299,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -205,6 +219,8 @@
       "accuracy": 0.8755998523440384,
       "macro_f1": 0.8893966829236483,
       "dev_accuracy": 0.8860348664688428,
+      "wrong_labels": 1477,
+      "wrong_sira_dermason": 373,
       "varieties_seen": 7,
       "propagated_wrong_pct": 13.633007199556952,
       "n_train": 10834
@@ -215,6 +231,8 @@
       "accuracy": 0.8608342561830934,
       "macro_f1": 0.8770090629959183,
       "dev_accuracy": 0.8751854599406528,
+      "wrong_labels": 532,
+      "wrong_sira_dermason": 141,
       "varieties_seen": 7,
       "propagated_wrong_pct": 9.799226376864985,
       "n_train": 5429
@@ -225,6 +243,8 @@
       "accuracy": 0.8600959763750461,
       "macro_f1": 0.8762814161978894,
       "dev_accuracy": 0.8674888724035609,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -235,6 +255,8 @@
       "accuracy": 0.8899963086009598,
       "macro_f1": 0.9054462216986232,
       "dev_accuracy": 0.8970697329376854,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -245,6 +267,8 @@
       "accuracy": 0.8988556662975268,
       "macro_f1": 0.9129286029861657,
       "dev_accuracy": 0.9070845697329377,
+      "wrong_labels": 1079,
+      "wrong_sira_dermason": 451,
       "varieties_seen": 7,
       "propagated_wrong_pct": 9.9593871146391,
       "n_train": 10834
@@ -255,6 +279,8 @@
       "accuracy": 0.8999630860095976,
       "macro_f1": 0.9130748143710382,
       "dev_accuracy": 0.9070845697329377,
+      "wrong_labels": 304,
+      "wrong_sira_dermason": 164,
       "varieties_seen": 7,
       "propagated_wrong_pct": 5.599557929637134,
       "n_train": 5429
@@ -265,6 +291,8 @@
       "accuracy": 0.8504983388704319,
       "macro_f1": 0.868886405059763,
       "dev_accuracy": 0.8544139465875371,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -275,6 +303,8 @@
       "accuracy": 0.8571428571428571,
       "macro_f1": 0.8855294379741352,
       "dev_accuracy": 0.86776706231454,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -285,6 +315,8 @@
       "accuracy": 0.8516057585825028,
       "macro_f1": 0.8825173004758712,
       "dev_accuracy": 0.8608123145400594,
+      "wrong_labels": 1922,
+      "wrong_sira_dermason": 906,
       "varieties_seen": 7,
       "propagated_wrong_pct": 17.740446741738968,
       "n_train": 10834
@@ -295,6 +327,8 @@
       "accuracy": 0.8442229605020303,
       "macro_f1": 0.8752203514109362,
       "dev_accuracy": 0.858030415430267,
+      "wrong_labels": 781,
+      "wrong_sira_dermason": 450,
       "varieties_seen": 7,
       "propagated_wrong_pct": 14.38040876450009,
       "n_train": 5431
@@ -305,6 +339,8 @@
       "accuracy": 0.8191214470284238,
       "macro_f1": 0.8304510079862533,
       "dev_accuracy": 0.8345697329376854,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -315,6 +351,8 @@
       "accuracy": 0.8888888888888888,
       "macro_f1": 0.9024004669430367,
       "dev_accuracy": 0.8939169139465876,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -325,6 +363,8 @@
       "accuracy": 0.8829826504245109,
       "macro_f1": 0.8959632496207828,
       "dev_accuracy": 0.8879821958456974,
+      "wrong_labels": 1527,
+      "wrong_sira_dermason": 709,
       "varieties_seen": 7,
       "propagated_wrong_pct": 14.094517260476277,
       "n_train": 10834
@@ -335,6 +375,8 @@
       "accuracy": 0.8807678110003692,
       "macro_f1": 0.8944904408745382,
       "dev_accuracy": 0.8860348664688428,
+      "wrong_labels": 604,
+      "wrong_sira_dermason": 345,
       "varieties_seen": 7,
       "propagated_wrong_pct": 11.123388581952117,
       "n_train": 5430
@@ -345,6 +387,8 @@
       "accuracy": 0.858250276854928,
       "macro_f1": 0.8764527138499487,
       "dev_accuracy": 0.8592359050445104,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -355,6 +399,8 @@
       "accuracy": 0.8837209302325582,
       "macro_f1": 0.8943248411388417,
       "dev_accuracy": 0.8911350148367952,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -365,6 +411,8 @@
       "accuracy": 0.8914728682170543,
       "macro_f1": 0.9040635282328163,
       "dev_accuracy": 0.8926186943620178,
+      "wrong_labels": 1271,
+      "wrong_sira_dermason": 488,
       "varieties_seen": 7,
       "propagated_wrong_pct": 11.73158574856932,
       "n_train": 10834
@@ -375,6 +423,8 @@
       "accuracy": 0.8803986710963455,
       "macro_f1": 0.8926728505927299,
       "dev_accuracy": 0.8808419881305638,
+      "wrong_labels": 451,
+      "wrong_sira_dermason": 189,
       "varieties_seen": 7,
       "propagated_wrong_pct": 8.305709023941068,
       "n_train": 5430
@@ -385,6 +435,8 @@
       "accuracy": 0.8490217792543374,
       "macro_f1": 0.848621771495208,
       "dev_accuracy": 0.8488501483679525,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -395,6 +447,8 @@
       "accuracy": 0.8807678110003692,
       "macro_f1": 0.8896935688946742,
       "dev_accuracy": 0.8900222551928784,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -405,6 +459,8 @@
       "accuracy": 0.8851974898486527,
       "macro_f1": 0.8966866724542891,
       "dev_accuracy": 0.8987388724035609,
+      "wrong_labels": 1300,
+      "wrong_sira_dermason": 617,
       "varieties_seen": 7,
       "propagated_wrong_pct": 11.999261583902529,
       "n_train": 10834
@@ -415,6 +471,8 @@
       "accuracy": 0.8925802879291251,
       "macro_f1": 0.9062533151196284,
       "dev_accuracy": 0.9014280415430267,
+      "wrong_labels": 446,
+      "wrong_sira_dermason": 293,
       "varieties_seen": 7,
       "propagated_wrong_pct": 8.213627992633517,
       "n_train": 5430
@@ -425,6 +483,8 @@
       "accuracy": 0.8752307124400147,
       "macro_f1": 0.8861451283499064,
       "dev_accuracy": 0.8723108308605341,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -435,6 +495,8 @@
       "accuracy": 0.8792912513842747,
       "macro_f1": 0.8948488822976436,
       "dev_accuracy": 0.8883531157270029,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -445,6 +507,8 @@
       "accuracy": 0.8970099667774086,
       "macro_f1": 0.9102088098428615,
       "dev_accuracy": 0.9023553412462908,
+      "wrong_labels": 1319,
+      "wrong_sira_dermason": 599,
       "varieties_seen": 7,
       "propagated_wrong_pct": 12.174635407051873,
       "n_train": 10834
@@ -455,6 +519,8 @@
       "accuracy": 0.8911037283130306,
       "macro_f1": 0.9051449938925591,
       "dev_accuracy": 0.8952151335311572,
+      "wrong_labels": 492,
+      "wrong_sira_dermason": 286,
       "varieties_seen": 7,
       "propagated_wrong_pct": 9.067453004054553,
       "n_train": 5426
@@ -465,6 +531,8 @@
       "accuracy": 0.8652639350313769,
       "macro_f1": 0.8726494754058837,
       "dev_accuracy": 0.8738872403560831,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -475,6 +543,8 @@
       "accuracy": 0.8748615725359912,
       "macro_f1": 0.8908622294312927,
       "dev_accuracy": 0.8783382789317508,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -485,6 +555,8 @@
       "accuracy": 0.8822443706164637,
       "macro_f1": 0.8945142720323733,
       "dev_accuracy": 0.8801001483679525,
+      "wrong_labels": 1547,
+      "wrong_sira_dermason": 690,
       "varieties_seen": 7,
       "propagated_wrong_pct": 14.27912128484401,
       "n_train": 10834
@@ -495,6 +567,8 @@
       "accuracy": 0.8626799557032115,
       "macro_f1": 0.8781088363943026,
       "dev_accuracy": 0.8601632047477745,
+      "wrong_labels": 627,
+      "wrong_sira_dermason": 309,
       "varieties_seen": 7,
       "propagated_wrong_pct": 11.549088229876588,
       "n_train": 5429
@@ -505,6 +579,8 @@
       "accuracy": 0.7574750830564784,
       "macro_f1": 0.7423291865175694,
       "dev_accuracy": 0.7567692878338279,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -515,6 +591,8 @@
       "accuracy": 0.8733850129198967,
       "macro_f1": 0.888987164553671,
       "dev_accuracy": 0.875463649851632,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -525,6 +603,8 @@
       "accuracy": 0.8767072720561092,
       "macro_f1": 0.8917051629147122,
       "dev_accuracy": 0.8814910979228486,
+      "wrong_labels": 1460,
+      "wrong_sira_dermason": 598,
       "varieties_seen": 7,
       "propagated_wrong_pct": 13.476093778844378,
       "n_train": 10834
@@ -535,6 +615,8 @@
       "accuracy": 0.8619416758951642,
       "macro_f1": 0.880549388041261,
       "dev_accuracy": 0.865263353115727,
+      "wrong_labels": 552,
+      "wrong_sira_dermason": 260,
       "varieties_seen": 7,
       "propagated_wrong_pct": 10.171365395245992,
       "n_train": 5427
@@ -545,6 +627,8 @@
       "accuracy": 0.784422296050203,
       "macro_f1": 0.7859141273415283,
       "dev_accuracy": 0.7855155786350149,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -555,6 +639,8 @@
       "accuracy": 0.8660022148394242,
       "macro_f1": 0.88723838401616,
       "dev_accuracy": 0.8764836795252225,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -565,6 +651,8 @@
       "accuracy": 0.8870431893687708,
       "macro_f1": 0.9030415514188761,
       "dev_accuracy": 0.8950296735905044,
+      "wrong_labels": 1272,
+      "wrong_sira_dermason": 561,
       "varieties_seen": 7,
       "propagated_wrong_pct": 11.740815949787706,
       "n_train": 10834
@@ -575,6 +663,8 @@
       "accuracy": 0.8833517903285345,
       "macro_f1": 0.9001704694681207,
       "dev_accuracy": 0.8903004451038575,
+      "wrong_labels": 437,
+      "wrong_sira_dermason": 247,
       "varieties_seen": 7,
       "propagated_wrong_pct": 8.050847457627118,
       "n_train": 5428
@@ -585,6 +675,8 @@
       "accuracy": 0.8191214470284238,
       "macro_f1": 0.782231748447144,
       "dev_accuracy": 0.8124072700296736,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -595,6 +687,8 @@
       "accuracy": 0.8652639350313769,
       "macro_f1": 0.8826376998688212,
       "dev_accuracy": 0.8782455489614244,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -605,6 +699,8 @@
       "accuracy": 0.88187523071244,
       "macro_f1": 0.897052338182137,
       "dev_accuracy": 0.8942878338278932,
+      "wrong_labels": 1525,
+      "wrong_sira_dermason": 838,
       "varieties_seen": 7,
       "propagated_wrong_pct": 14.076056858039504,
       "n_train": 10834
@@ -615,6 +711,8 @@
       "accuracy": 0.8634182355112587,
       "macro_f1": 0.8843480953670196,
       "dev_accuracy": 0.8767618694362018,
+      "wrong_labels": 576,
+      "wrong_sira_dermason": 384,
       "varieties_seen": 7,
       "propagated_wrong_pct": 10.609688708786148,
       "n_train": 5429
@@ -625,6 +723,8 @@
       "accuracy": 0.8693244739756367,
       "macro_f1": 0.8801459478799616,
       "dev_accuracy": 0.8788946587537092,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -635,6 +735,8 @@
       "accuracy": 0.8947951273532669,
       "macro_f1": 0.9061651099391056,
       "dev_accuracy": 0.8991097922848664,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -645,6 +747,8 @@
       "accuracy": 0.8959025470653378,
       "macro_f1": 0.9061221663404709,
       "dev_accuracy": 0.8979043026706232,
+      "wrong_labels": 1312,
+      "wrong_sira_dermason": 510,
       "varieties_seen": 7,
       "propagated_wrong_pct": 12.110023998523168,
       "n_train": 10834
@@ -655,6 +759,8 @@
       "accuracy": 0.8815060908084164,
       "macro_f1": 0.8941739143797551,
       "dev_accuracy": 0.8879821958456974,
+      "wrong_labels": 450,
+      "wrong_sira_dermason": 210,
       "varieties_seen": 7,
       "propagated_wrong_pct": 8.287292817679557,
       "n_train": 5430
@@ -665,6 +771,8 @@
       "accuracy": 0.7903285345145811,
       "macro_f1": 0.792889397560175,
       "dev_accuracy": 0.7895029673590505,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -675,6 +783,8 @@
       "accuracy": 0.8866740494647471,
       "macro_f1": 0.9044090542237991,
       "dev_accuracy": 0.8839020771513353,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -685,6 +795,8 @@
       "accuracy": 0.8940568475452196,
       "macro_f1": 0.910043748209335,
       "dev_accuracy": 0.8964206231454006,
+      "wrong_labels": 1271,
+      "wrong_sira_dermason": 624,
       "varieties_seen": 7,
       "propagated_wrong_pct": 11.73158574856932,
       "n_train": 10834
@@ -695,6 +807,8 @@
       "accuracy": 0.8859357696566998,
       "macro_f1": 0.899696622808759,
       "dev_accuracy": 0.890856824925816,
+      "wrong_labels": 440,
+      "wrong_sira_dermason": 267,
       "varieties_seen": 7,
       "propagated_wrong_pct": 8.103130755064457,
       "n_train": 5430
@@ -705,6 +819,8 @@
       "accuracy": 0.8305647840531561,
       "macro_f1": 0.8429241038021656,
       "dev_accuracy": 0.8345697329376854,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -715,6 +831,8 @@
       "accuracy": 0.896640826873385,
       "macro_f1": 0.9100322677656028,
       "dev_accuracy": 0.8992025222551929,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -725,6 +843,8 @@
       "accuracy": 0.8940568475452196,
       "macro_f1": 0.9077280449368128,
       "dev_accuracy": 0.8976261127596439,
+      "wrong_labels": 1338,
+      "wrong_sira_dermason": 495,
       "varieties_seen": 7,
       "propagated_wrong_pct": 12.350009230201218,
       "n_train": 10834
@@ -735,6 +855,8 @@
       "accuracy": 0.8844592100406053,
       "macro_f1": 0.8997944833384642,
       "dev_accuracy": 0.8877967359050445,
+      "wrong_labels": 477,
+      "wrong_sira_dermason": 200,
       "varieties_seen": 7,
       "propagated_wrong_pct": 8.7893864013267,
       "n_train": 5427
@@ -745,6 +867,8 @@
       "accuracy": 0.8741232927279439,
       "macro_f1": 0.8758870195871591,
       "dev_accuracy": 0.8734235905044511,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -755,6 +879,8 @@
       "accuracy": 0.9077150239940938,
       "macro_f1": 0.9213402203153443,
       "dev_accuracy": 0.9112574183976261,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -765,6 +891,8 @@
       "accuracy": 0.9058693244739756,
       "macro_f1": 0.9207967390664734,
       "dev_accuracy": 0.9074554896142433,
+      "wrong_labels": 1156,
+      "wrong_sira_dermason": 484,
       "varieties_seen": 7,
       "propagated_wrong_pct": 10.670112608454865,
       "n_train": 10834
@@ -775,6 +903,8 @@
       "accuracy": 0.9010705057216685,
       "macro_f1": 0.9155932254350541,
       "dev_accuracy": 0.8987388724035609,
+      "wrong_labels": 381,
+      "wrong_sira_dermason": 184,
       "varieties_seen": 7,
       "propagated_wrong_pct": 7.020453289110005,
       "n_train": 5427
@@ -785,6 +915,8 @@
       "accuracy": 0.8567737172388336,
       "macro_f1": 0.8661054651776693,
       "dev_accuracy": 0.8732381305637982,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -795,6 +927,8 @@
       "accuracy": 0.8722775932078257,
       "macro_f1": 0.8832095838767652,
       "dev_accuracy": 0.8735163204747775,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -805,6 +939,8 @@
       "accuracy": 0.8733850129198967,
       "macro_f1": 0.888044384913078,
       "dev_accuracy": 0.8798219584569733,
+      "wrong_labels": 1641,
+      "wrong_sira_dermason": 749,
       "varieties_seen": 7,
       "propagated_wrong_pct": 15.146760199372347,
       "n_train": 10834
@@ -815,6 +951,8 @@
       "accuracy": 0.8637873754152824,
       "macro_f1": 0.8794946842256731,
       "dev_accuracy": 0.8681379821958457,
+      "wrong_labels": 631,
+      "wrong_sira_dermason": 339,
       "varieties_seen": 7,
       "propagated_wrong_pct": 11.612072138387926,
       "n_train": 5434
@@ -825,6 +963,8 @@
       "accuracy": 0.7807308970099668,
       "macro_f1": 0.7774803244194571,
       "dev_accuracy": 0.7896884272997032,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -835,6 +975,8 @@
       "accuracy": 0.8748615725359912,
       "macro_f1": 0.8877706978977937,
       "dev_accuracy": 0.8851075667655787,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -845,6 +987,8 @@
       "accuracy": 0.8833517903285345,
       "macro_f1": 0.8972785440091192,
       "dev_accuracy": 0.888816765578635,
+      "wrong_labels": 1312,
+      "wrong_sira_dermason": 593,
       "varieties_seen": 7,
       "propagated_wrong_pct": 12.110023998523168,
       "n_train": 10834
@@ -855,6 +999,8 @@
       "accuracy": 0.8748615725359912,
       "macro_f1": 0.8896886974920154,
       "dev_accuracy": 0.884272997032641,
+      "wrong_labels": 412,
+      "wrong_sira_dermason": 249,
       "varieties_seen": 7,
       "propagated_wrong_pct": 7.59027266028003,
       "n_train": 5428
@@ -865,6 +1011,8 @@
       "accuracy": 0.8102620893318567,
       "macro_f1": 0.8004674719300331,
       "dev_accuracy": 0.8112017804154302,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -875,6 +1023,8 @@
       "accuracy": 0.8815060908084164,
       "macro_f1": 0.8995681652655451,
       "dev_accuracy": 0.8882603857566765,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -885,6 +1035,8 @@
       "accuracy": 0.8807678110003692,
       "macro_f1": 0.8996994273593966,
       "dev_accuracy": 0.8844584569732937,
+      "wrong_labels": 1370,
+      "wrong_sira_dermason": 696,
       "varieties_seen": 7,
       "propagated_wrong_pct": 12.645375669189587,
       "n_train": 10834
@@ -895,6 +1047,8 @@
       "accuracy": 0.8748615725359912,
       "macro_f1": 0.895377020469227,
       "dev_accuracy": 0.8789873887240356,
+      "wrong_labels": 450,
+      "wrong_sira_dermason": 278,
       "varieties_seen": 7,
       "propagated_wrong_pct": 8.288819303739178,
       "n_train": 5429
@@ -905,6 +1059,8 @@
       "accuracy": 0.8715393133997785,
       "macro_f1": 0.8787243087180796,
       "dev_accuracy": 0.8746290801186943,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -915,6 +1071,8 @@
       "accuracy": 0.9043927648578811,
       "macro_f1": 0.9192727803099733,
       "dev_accuracy": 0.9025408011869436,
+      "wrong_labels": 0,
+      "wrong_sira_dermason": 0,
       "varieties_seen": 7,
       "propagated_wrong_pct": 0.0,
       "n_train": 50
@@ -925,6 +1083,8 @@
       "accuracy": 0.905500184569952,
       "macro_f1": 0.9193589086007578,
       "dev_accuracy": 0.9024480712166172,
+      "wrong_labels": 1226,
+      "wrong_sira_dermason": 517,
       "varieties_seen": 7,
       "propagated_wrong_pct": 11.316226693741923,
       "n_train": 10834
@@ -935,6 +1095,8 @@
       "accuracy": 0.9007013658176449,
       "macro_f1": 0.9144766365898597,
       "dev_accuracy": 0.8957715133531158,
+      "wrong_labels": 441,
+      "wrong_sira_dermason": 238,
       "varieties_seen": 7,
       "propagated_wrong_pct": 8.124539425202652,
       "n_train": 5428
@@ -949,6 +1111,7 @@
     "SEKER",
     "SIRA"
   ],
+  "sira_dermason_share_of_propagation_errors": 0.4434938249507786,
   "dev_confusion_all_seeds": {
     "Random 50": [
       [

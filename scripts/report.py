@@ -28,12 +28,13 @@ ctx = dict(
     lnn=math.log(total), bicpen=36 * math.log(total), bg=", ".join(str(b["kept"]) for b in E["bayesian"][:5]),
     gw=sum(mb["gmm"][k]["ari"] > mb["kmeans"][k]["ari"] for k in mb["gmm"]),
     gb=max(r["ari"] for r in mb["gmm"].values()), kb=max(r["ari"] for r in mb["kmeans"].values()),
-    purity=purity["gmm"], kpurity=purity["kmeans"], pg=100 * (acc["Propagated to all"] - acc["Representative 50"]),
+    sd_share=G["sira_dermason_share_of_propagation_errors"], ax=S["variety_axis_ratio_1_to_3"].values(), purity=purity["gmm"], kpurity=purity["kmeans"], pg=100 * (acc["Propagated to all"] - acc["Representative 50"]),
     dec={p: load_decision(p) for p in "abdef"})
 kept = [[b["kept"] for b in E["bayesian"][i:i + 5]] for i in (0, 5, 10)]
 assert kept[0] == kept[1] == kept[2], "report text says the kept count does not depend on the prior"
 
 env = Environment(undefined=StrictUndefined, trim_blocks=True)
+env.filters["c"] = lambda x: f"{x:,.0f}"
 for n in range(4):
     env.filters[f"f{n}"] = lambda x, n=n: f"{x:.{n}f}"
     env.filters[f"p{n}"] = lambda x, n=n: f"{100 * x:.{n}f}%"

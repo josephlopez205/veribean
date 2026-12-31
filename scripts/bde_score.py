@@ -99,6 +99,10 @@ ax[1].legend(fontsize=7); ax[1].set(xlabel="PC1", title="Least certain membershi
 fig.tight_layout(); save_fig(fig, "e_uncertain")
 
 prob_top = P.max(1)
+axis_ratio = {}
+for v in names:
+    ev = np.linalg.eigvalsh(np.cov(Z[(y == v).to_numpy()].T))[::-1]
+    axis_ratio[v] = float(np.sqrt(ev[0] / ev[2]))
 means = Xdev.groupby(y)[["Area", "AspectRation", "roundness", "Compactness"]].mean()
 save_result("part_bde_scores", {
     "scores": rows, "tables": {n: t.to_dict("index") for n, t in tables.items()},
@@ -106,7 +110,7 @@ save_result("part_bde_scores", {
     "matched_seed_sd": runs.groupby(["model", "k"])["ari"].std().unstack(0).to_dict(),
     "uncertain": unc, "share_top_probability_below_0.9": float((prob_top < .9).mean()),
     "same_variety_pairs_in_top20": sum(len(set(u["component_varieties"])) == 1 for u in unc),
-    "variety_means": means.to_dict("index"), "bic_15": gm.bic(Z)})
+    "variety_axis_ratio_1_to_3": axis_ratio, "variety_means": means.to_dict("index"), "bic_15": gm.bic(Z)})
 print(pd.DataFrame(rows).round(3).to_string())
 for n, t in tables.items(): print(n); print(t.to_string())
 print(best["ari"].unstack(0).round(3).T.to_string()); print(means.round(3).to_string())

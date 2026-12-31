@@ -671,6 +671,15 @@
   ],
   "share_top_probability_below_0.9": 0.19291120546427912,
   "same_variety_pairs_in_top20": 10,
+  "variety_axis_ratio_1_to_3": {
+    "BARBUNYA": 1.3161954932838413,
+    "BOMBAY": 2.02193125691791,
+    "CALI": 1.8467722483406317,
+    "DERMASON": 1.4498040873629527,
+    "HOROZ": 2.077517498045864,
+    "SEKER": 2.2164030333408187,
+    "SIRA": 1.432382789715164
+  },
   "variety_means": {
     "BARBUNYA": {
       "Area": 69676.34437086093,

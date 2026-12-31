@@ -28,6 +28,8 @@ def evaluate(strategy, seed, rows, labels, labelled):
             # Agreement on the unlabelled development rows; used for the handoff choice instead of the test set.
             "dev_accuracy": accuracy_score(y[rest], clf.predict(Z[rest])) if len(rest) else np.nan,
             "dev_confusion": confusion_matrix(y[rest], clf.predict(Z[rest]), labels=classes) if len(rest) else None,
+            "wrong_labels": len(rows) - int((labels == y[rows]).sum()),
+            "wrong_sira_dermason": int(((labels != y[rows]) & np.isin(labels, ["SIRA", "DERMASON"]) & np.isin(y[rows], ["SIRA", "DERMASON"])).sum()),
             "varieties_seen": len(np.unique(y[labelled])), "propagated_wrong_pct": 100 * (labels != y[rows]).mean(), "n_train": len(rows)}
 
 
@@ -49,6 +51,7 @@ confusion = {s: sum(R[R.strategy == s].dev_confusion) for s in R.strategy.unique
 R = R.drop(columns="dev_confusion")
 full = evaluate("All labels", 0, np.arange(len(Z)), y, np.arange(len(Z)))
 full.pop("dev_confusion")
+P = R[R.strategy == "Propagated to all"]
 order = ["Random 50", "Representative 50", "Propagated to all", "Propagated to nearest 50%"]
 agg = R.groupby("strategy")[["accuracy", "macro_f1", "dev_accuracy", "varieties_seen", "propagated_wrong_pct", "n_train"]].agg(["mean", "std"]).loc[order]
 W = R.pivot(index="seed", columns="strategy", values="accuracy")
@@ -67,5 +70,5 @@ for a in ax: a.xaxis.set_major_locator(plt.MaxNLocator(5))
 ax[0].invert_yaxis(); fig.tight_layout(); save_fig(fig, "g_fifty")
 save_result("part_g", {"summary": {s: {c: {"mean": agg.loc[s, (c, "mean")], "sd": agg.loc[s, (c, "std")]} for c in agg.columns.levels[0]} for s in order},
                        "all_labels": full, "paired_vs_random": paired, "runs": R.to_dict("records"),
-                       "classes": classes, "dev_confusion_all_seeds": confusion})
+                       "classes": classes, "sira_dermason_share_of_propagation_errors": float(P.wrong_sira_dermason.sum() / P.wrong_labels.sum()), "dev_confusion_all_seeds": confusion})
 print(agg.round(3).T.to_string()); print(full); print(pd.DataFrame(paired).round(4).to_string())
