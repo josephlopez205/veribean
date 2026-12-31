@@ -49,6 +49,10 @@ ctx["score_commit"], ctx["f_commit"] = first_commit("results/part_bde_scores.jso
 for src, dst in (("docs/decision_log.template.md", "docs/decision_log.md"), ("handoff/handoff.template.md", "handoff/README.md")):
     (ROOT / dst).write_text(env.from_string((ROOT / src).read_text(encoding="utf-8")).render(ctx), encoding="utf-8", newline="\n")
 
+if not (ROOT / "paper").exists():
+    print("No paper/ folder (it is kept out of Git): the decision log and handoff are written, the PDFs are skipped.")
+    sys.exit()
+
 # LaTeX documents use \VAR{...} and \BLOCK{...}, and percentages must be escaped.
 tex = env.overlay(variable_start_string=r"\VAR{", variable_end_string="}", block_start_string=r"\BLOCK{", block_end_string="}",
                   comment_start_string="<#", comment_end_string="#>")

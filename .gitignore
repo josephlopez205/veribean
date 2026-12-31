@@ -3,3 +3,8 @@ __pycache__/
 .pytest_cache/
 data/
 *.log
+paper/
+/design/
+Unit 8 Unsupervised Learning Project.pdf
+.vercel/
+.env*

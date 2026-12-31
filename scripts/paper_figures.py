@@ -14,6 +14,8 @@ from beans.kmeans import NumpyKMeans
 from beans.representation import make_representation
 
 OUT = ROOT / "paper" / "figures"
+if not OUT.parent.exists():
+    sys.exit(print("No paper/ folder (it is kept out of Git): nothing to draw."))
 OUT.mkdir(parents=True, exist_ok=True)
 COL, PAGE = 3.5, 7.16  # IEEE column and text widths, inches
 TNR = "Times New Roman"

@@ -1,0 +1,13 @@
+{
+  "note": "Every value is an assumption (A) chosen for the class prototype. None comes from a real cooperative.",
+  "currency": "PHP",
+  "expert_cost_per_hour": 300,
+  "grains_per_hour_by_hand": 400,
+  "grains_checked_now": 400,
+  "false_alarm_cost": 1500,
+  "missed_lot_cost": 15000,
+  "contaminated_share": 0.10,
+  "unfamiliar_share_of_contaminated": 0.25,
+  "running_cost_per_lot": 5,
+  "lots_per_year": 500
+}

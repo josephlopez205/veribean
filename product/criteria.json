@@ -1,0 +1,19 @@
+{
+  "agreed_before": "opening the test rows for lot evaluation; the targets are those proposed in PRODUCT_PLAN.md, Section 6",
+  "pipeline_version": "1.0.0",
+  "purity_target": 0.95,
+  "lot_size": 400,
+  "lots_per_variety_and_level": 56,
+  "max_wrong_reject_at_0": 0.05,
+  "max_wrong_accept_at_20": 0.05,
+  "min_interval_coverage": 0.90,
+  "min_expert_grain_saving": 0.50,
+  "max_seconds_400_grains": 10,
+  "min_testers_unaided": "4 of 5",
+  "expert_grains_rule": "The current process checks all 400 grains of the sample. With the tool, the expert checks the flagged grains of every lot, whatever the recommendation.",
+  "baselines": {
+    "expert_same_effort": "An error-free expert checks as many random grains as the tool flags, with an exact 95% binomial interval and the same rule.",
+    "expert_full_sample": "An error-free expert checks all 400 grains, with the same interval and rule.",
+    "area_only": "A grain fits if its area lies within the central 95% of the declared variety in the fit set. Same correction, interval and rule."
+  }
+}
