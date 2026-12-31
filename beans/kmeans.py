@@ -36,8 +36,7 @@ def lloyd(X, centers, max_iter=300, tol=1e-4):
             far = nearest.argmax()
             labels[far], nearest[far] = j, -1
         counts = np.bincount(labels, minlength=k)
-        sums = np.zeros_like(centers)
-        np.add.at(sums, labels, X)
+        sums = np.column_stack([np.bincount(labels, weights=col, minlength=k) for col in X.T])
         new = np.where(counts[:, None] > 0, sums / np.maximum(counts, 1)[:, None], centers)
         shift = ((new - centers) ** 2).sum()
         centers = new
